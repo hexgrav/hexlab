@@ -4,9 +4,15 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { useGSAP } from '@gsap/react';
 import DodgeField from './components/DodgeField.jsx';
 import TiltedCard from './components/TiltedCard.jsx';
+import ClickSpark from './components/ClickSpark.jsx';
+import Magnet from './components/Magnet.jsx';
+import BlurText from './components/BlurText.jsx';
+import CircularText from './components/CircularText.jsx';
+import SpotlightCard from './components/SpotlightCard.jsx';
 import './App.css';
 
 const Silk = lazy(() => import('./components/Silk.jsx'));
+const Aurora = lazy(() => import('./components/Aurora.jsx'));
 const ParticleRays = lazy(() => import('./components/ParticleRays.jsx'));
 const NeonGlyphs = lazy(() => import('./components/NeonGlyphs.jsx'));
 
@@ -85,6 +91,7 @@ export default function App() {
           <a href="#kit">O kit</a>
           <a href="#laboratorio">Laboratório</a>
           <a href="#brincar">Brincar</a>
+          <a href="#mais">Mais peças</a>
           <a href="#fontes">Fontes</a>
         </nav>
         <a className="header-cta" href="https://github.com/Menocare-Saude/menocare-ui-kit" target="_blank" rel="noreferrer">
@@ -128,7 +135,9 @@ export default function App() {
               Tudo saiu das pastas do kit: componentes, skills de motion e demos reais.
             </p>
             <div className="hero-actions hero-load">
-              <a className="button button-primary" href="#kit">Explorar o kit</a>
+              <Magnet padding={90} magnetStrength={2.4} disabled={reducedMotion}>
+                <a className="button button-primary" href="#kit">Explorar o kit</a>
+              </Magnet>
               <a className="button button-ghost" href="#brincar">Ir direto ao jogo</a>
             </div>
             <ul className="hero-chips" aria-label="Números do kit">
@@ -137,6 +146,16 @@ export default function App() {
               <li className="hero-chip"><strong>GSAP</strong><span>scroll + timeline</span></li>
               <li className="hero-chip"><strong>3D</strong><span>img2threejs</span></li>
             </ul>
+          </div>
+          <div className="hero-badge" aria-hidden="true">
+            <CircularText
+              text="MENOCARE·UI·KIT ✦ H7-KIT ✦ DO ZERO ✦ "
+              spinDuration={20}
+              onHover="speedUp"
+              size={128}
+              fontSize={13}
+              fontWeight={700}
+            />
           </div>
           <p className="scroll-hint" aria-hidden="true">role ↓</p>
         </section>
@@ -263,6 +282,7 @@ export default function App() {
             <p className="section-lead reveal">
               Ele foge algumas vezes, cansa e desiste. No celular, toque para seguir o jogo.
             </p>
+            <ClickSpark sparkColor="#E07A5F" sparkSize={10} sparkRadius={20} sparkCount={9} duration={550}>
             <div className="play-box reveal">
               <DodgeField
                 className="play-field"
@@ -287,6 +307,60 @@ export default function App() {
               <p className="play-status" aria-live="polite">
                 {caught ? 'Pegou! É assim que o kit transforma um clique em pequena história.' : 'O botão de verdade da página nunca foge. Este é só o playground.'}
               </p>
+            </div>
+            </ClickSpark>
+          </div>
+        </section>
+
+        <section className="section mais-section" id="mais" aria-labelledby="mais-title">
+          <div className="aurora-band" aria-hidden="true">
+            <Suspense fallback={null}>
+              <Aurora
+                colorStops={['#64428c', '#C85D42', '#8a5aa8', '#E07A5F']}
+                amplitude={1.15}
+                blend={0.55}
+                speed={reducedMotion ? 0 : 0.65}
+                height={0.55}
+                glow={0.5}
+                mouseInteraction={!reducedMotion}
+                intro={!reducedMotion}
+                paused={reducedMotion}
+                dpr={1.1}
+              />
+            </Suspense>
+          </div>
+          <div className="section-inner">
+            <p className="eyebrow reveal"><span className="eyebrow-dot" /> Peças que ainda não tinham aparecido</p>
+            <BlurText
+              text="Aurora, brilho e texto que entra desfocado"
+              className="blur-h2"
+              delay={55}
+              animateBy="words"
+              direction="top"
+              threshold={0.2}
+              rootMargin="0px 0px -10% 0px"
+            />
+            <p className="section-lead reveal">
+              Nesta rodada entraram Aurora (fundo), ClickSpark (clique no playground),
+              Magnet (no botão principal do hero), CircularText (selo giratório) e SpotlightCard (abaixo).
+              Mesma regra de sempre: um herói por vez.
+            </p>
+            <div className="mais-grid reveal">
+              <SpotlightCard className="spot-card" theme="light" spotlightColor="rgba(100, 66, 140, 0.22)" intensity={0.22}>
+                <small>Animations · Magnet</small>
+                <h3>O botão vem até você</h3>
+                <p>No hero, o CTA principal puxa levemente na direção do cursor. Passe perto e sinta.</p>
+              </SpotlightCard>
+              <SpotlightCard className="spot-card" theme="light" spotlightColor="rgba(200, 93, 66, 0.22)" intensity={0.22}>
+                <small>Animations · ClickSpark</small>
+                <h3>Clique vira faísca</h3>
+                <p>No playground, cada clique solta um estalo curto. Feedback claro, sem poluir.</p>
+              </SpotlightCard>
+              <SpotlightCard className="spot-card" theme="light" spotlightColor="rgba(47, 125, 94, 0.2)" intensity={0.22}>
+                <small>TextAnimations · CircularText</small>
+                <h3>Selo que gira</h3>
+                <p>O carimbo circular no hero usa CircularText. Passe o mouse e ele acelera.</p>
+              </SpotlightCard>
             </div>
           </div>
         </section>
