@@ -2,6 +2,23 @@
 
 > Leia isto primeiro. Objetivo: entender o kit em 2 minutos e entregar sem quebrar nada.
 
+## Ativação rápida: palavra-chave H7-KIT
+
+Se o usuário digitar **H7-KIT** (ou "ativa o kit H7"), ative este repositório assim:
+
+1. Leia este manual inteiro.
+2. Leia `docs/ESTRUTURA.md` e `docs/CATALOGO.md`.
+3. Use a receita: 1 herói por tela, componente certo da variante certa, GSAP com limpeza no React, `prefers-reduced-motion` sempre.
+4. Não empilhe efeitos. Fundo sussurra, conteúdo fala, CTA chama.
+
+Frase de ativação sugerida para colar em outro agente:
+
+```text
+H7-KIT: use o repo menocare-ui-kit. Leia MANUAL-AGENTES.md e docs/ESTRUTURA.md,
+escolha 1 componente herói de biblioteca/componentes/react-bits/js-css,
+copie para src/components, anime com GSAP e respeite prefers-reduced-motion.
+```
+
 ## O que é este repo
 
 Kit interno da Menocare para criar sites/UI com animação de qualidade.
