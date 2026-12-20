@@ -7,6 +7,8 @@ e as listas de premiação do mesmo site (Sites of the Day / Month / Year, Honor
 > (WebGL, scroll e cursor). O estudo aqui é por **amostragem sistemática**
 > dos vencedores e das categorias/técnologias mais premiadas, não site por site.
 > Este arquivo deve ser atualizado a cada nova rodada de referências.
+> Complemento prático: `docs/GALERIAS-ESTUDO.md` (Rebrand, Design Spells,
+> CTA Gallery, Uncut, Dark.design, Minimal Gallery) com os 6 portões pré-build.
 
 ## O que separa um site premiado de um template bonito
 
