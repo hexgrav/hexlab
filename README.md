@@ -154,7 +154,7 @@ npm run dev
 
 - `exemplos/menocare-site` — landing Menocare (Silk no hero + DodgeField).
 - `exemplos/particle-rays-demo` — laboratório (ParticleRays/NeonGlyphs + GSAP).
-- `exemplos/hexcorp-security-demo` — demonstração Hexcorp Security (DarkVeil, Aurora, SpotlightCard, TiltedCard, Magnet, ClickSpark, DodgeField).
+- `exemplos/hexcorp-security-demo` — demonstração Hexcorp Security (DarkVeil, Aurora, SpotlightCard, TiltedCard, Magnet, ClickSpark, DodgeField). [Ver demo ao vivo](https://hexcorp-demonstracao-site-conceito-de-nr9a5cmwrp.openbot.site)
 
 ## Para agentes / IA
 

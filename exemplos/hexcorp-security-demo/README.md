@@ -4,6 +4,8 @@ Site conceito de uma empresa de cibersegurança, construído do zero
 a partir deste kit (`menocare-ui-kit`). Serve como vitrine de uso real
 dos componentes: não é um site de produção e não coleta dados.
 
+**[Ver demo ao vivo](https://hexcorp-demonstracao-site-conceito-de-nr9a5cmwrp.openbot.site)**
+
 ## Como rodar
 
 ```bash
