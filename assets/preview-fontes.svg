@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Preview de fontes do kit">
+  <rect width="1000" height="300" fill="#1d0f16"/>
+  <text x="40" y="48" font-family="'DM Sans', Arial, sans-serif" font-size="30" fill="#fff7f2">DM Sans — títulos limpos e modernos</text>
+  <text x="40" y="80" font-family="'DM Sans', Arial, sans-serif" font-size="14" fill="#cbb3ab">AaBbCc 0123456789 · usada na demo particle-rays</text>
+  <line x1="40" y1="100" x2="960" y2="100" stroke="#5b3546" stroke-width="1"/>
+  <text x="40" y="148" font-family="'Instrument Serif', Georgia, serif" font-style="italic" font-size="32" fill="#f0c9bb">Instrument Serif — elegância editorial</text>
+  <text x="40" y="178" font-family="'Instrument Serif', Georgia, serif" font-size="15" fill="#cbb3ab">AaBbCc 0123456789 · pares com DM Sans</text>
+  <line x1="40" y1="198" x2="960" y2="198" stroke="#5b3546" stroke-width="1"/>
+  <text x="40" y="244" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" fill="#fff7f2">Inter — texto de interface, legível em tudo</text>
+  <text x="40" y="272" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#cbb3ab">AaBbCc 0123456789 · fallback Segoe UI / system-ui na demo Menocare</text>
+  <circle cx="940" cy="42" r="5" fill="#f0a38a"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.5s" repeatCount="indefinite"/></circle>
+</svg>
