@@ -1,36 +1,78 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Menocare UI Kit">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Menocare UI Kit animado">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#2b1220"/>
-      <stop offset="0.55" stop-color="#571c33"/>
-      <stop offset="1" stop-color="#8a4b3a"/>
+      <stop offset="0" stop-color="#170d24"/>
+      <stop offset="0.52" stop-color="#3b214f"/>
+      <stop offset="0.8" stop-color="#64428c"/>
+      <stop offset="1" stop-color="#8a5aa8"/>
     </linearGradient>
-    <radialGradient id="glow1"><stop offset="0" stop-color="#f0a38a" stop-opacity="0.85"/><stop offset="1" stop-color="#f0a38a" stop-opacity="0"/></radialGradient>
-    <radialGradient id="glow2"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glowA"><stop offset="0" stop-color="#E07A5F" stop-opacity="0.75"/><stop offset="1" stop-color="#E07A5F" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowB"><stop offset="0" stop-color="#b794d9" stop-opacity="0.55"/><stop offset="1" stop-color="#b794d9" stop-opacity="0"/></radialGradient>
+    <clipPath id="frame"><rect width="1200" height="320" rx="18"/></clipPath>
   </defs>
-  <rect width="1200" height="300" fill="url(#bg)"/>
-  <circle cx="180" cy="80" r="120" fill="url(#glow1)">
-    <animate attributeName="cx" values="180;260;180" dur="9s" repeatCount="indefinite"/>
-    <animate attributeName="cy" values="80;60;80" dur="7s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="980" cy="220" r="150" fill="url(#glow2)">
-    <animate attributeName="cx" values="980;900;980" dur="11s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.75;0.35;0.75" dur="6s" repeatCount="indefinite"/>
-  </circle>
-  <g fill="#f2d9cf">
-    <circle cx="90" cy="60" r="3"><animate attributeName="opacity" values="0.2;1;0.2" dur="3s" repeatCount="indefinite"/></circle>
-    <circle cx="240" cy="40" r="2"><animate attributeName="opacity" values="1;0.2;1" dur="4s" begin="0.7s" repeatCount="indefinite"/></circle>
-    <circle cx="1080" cy="70" r="3"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.5s" begin="1s" repeatCount="indefinite"/></circle>
-    <circle cx="860" cy="250" r="2"><animate attributeName="opacity" values="1;0.25;1" dur="4.5s" begin="0.4s" repeatCount="indefinite"/></circle>
-    <circle cx="420" cy="260" r="2"><animate attributeName="opacity" values="0.25;1;0.25" dur="5s" repeatCount="indefinite"/></circle>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+
+    <!-- silk waves, seamless loop (periodo 600) -->
+    <g opacity="0.35">
+      <path d="M0 210 Q 75 170 150 210 T 300 210 T 450 210 T 600 210 T 750 210 T 900 210 T 1050 210 T 1200 210 T 1350 210 T 1500 210 T 1650 210 T 1800 210 V320 H0 Z" fill="#8a5aa8">
+        <animateTransform attributeName="transform" type="translate" values="0 0; -600 0" dur="16s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <g opacity="0.28">
+      <path d="M0 250 Q 75 215 150 250 T 300 250 T 450 250 T 600 250 T 750 250 T 900 250 T 1050 250 T 1200 250 T 1350 250 T 1500 250 T 1650 250 T 1800 250 V320 H0 Z" fill="#C85D42">
+        <animateTransform attributeName="transform" type="translate" values="-300 0; 300 0" dur="22s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <circle cx="230" cy="95" r="150" fill="url(#glowA)">
+      <animate attributeName="cx" values="230;300;230" dur="11s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="95;70;95" dur="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1010" cy="210" r="175" fill="url(#glowB)">
+      <animate attributeName="cx" values="1010;930;1010" dur="13s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8;0.45;0.8" dur="7s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- rising particles (particle-rays vibe) -->
+    <g fill="#F2EDE8">
+      <circle cx="140" cy="280" r="3"><animate attributeName="cy" values="280;60" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="7s" repeatCount="indefinite"/></circle>
+      <circle cx="330" cy="300" r="2"><animate attributeName="cy" values="300;80" dur="9s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="9s" begin="1.2s" repeatCount="indefinite"/></circle>
+      <circle cx="880" cy="290" r="3"><animate attributeName="cy" values="290;70" dur="8s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="8s" begin="0.6s" repeatCount="indefinite"/></circle>
+      <circle cx="1060" cy="300" r="2"><animate attributeName="cy" values="300;90" dur="10s" begin="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="10s" begin="2s" repeatCount="indefinite"/></circle>
+      <circle cx="520" cy="310" r="2"><animate attributeName="cy" values="310;110" dur="11s" begin="0.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.9;0" dur="11s" begin="0.3s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- floating glyphs (neon-glyphs vibe, discreto) -->
+    <g font-family="'Instrument Serif', Georgia, serif" fill="#E8D9D2">
+      <text x="120" y="90" font-size="26" opacity="0.8"><animate attributeName="y" values="90;72;90" dur="6s" repeatCount="indefinite"/>✦</text>
+      <text x="1020" y="90" font-size="22" opacity="0.7"><animate attributeName="y" values="90;74;90" dur="7s" begin="1s" repeatCount="indefinite"/>✦</text>
+      <text x="460" y="58" font-size="18" font-style="italic" opacity="0.65"><animate attributeName="y" values="58;46;58" dur="8s" begin="0.5s" repeatCount="indefinite"/>ui</text>
+    </g>
+
+    <!-- sheen sweep -->
+    <rect x="-320" y="0" width="300" height="320" fill="url(#sheen)">
+      <animate attributeName="x" values="-320;1320" dur="6.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- title block -->
+    <rect x="395" y="78" width="410" height="118" rx="18" fill="#ffffff" fill-opacity="0.07" stroke="#F2EDE8" stroke-opacity="0.55"/>
+    <text x="600" y="132" text-anchor="middle" font-family="'DM Sans', Arial, sans-serif" font-size="21" letter-spacing="6" fill="#E8D9D2">MENOCARE</text>
+    <text x="600" y="172" text-anchor="middle" font-family="'Instrument Serif', Georgia, serif" font-style="italic" font-size="40" fill="#FBF9FC">UI Kit vivo</text>
+    <text x="600" y="224" text-anchor="middle" font-family="'DM Sans', Arial, sans-serif" font-size="16" fill="#D8C9E8">241 componentes · motion com intenção · 3D com prova</text>
+
+    <g>
+      <rect x="520" y="244" width="160" height="36" rx="18" fill="#E07A5F">
+        <animateTransform attributeName="transform" type="translate" values="0 0; 0 -3; 0 0" dur="3.2s" repeatCount="indefinite"/>
+      </rect>
+      <text x="600" y="267" text-anchor="middle" font-family="'DM Sans', Arial, sans-serif" font-size="15" font-weight="bold" fill="#170d24">abra o kit ↓</text>
+    </g>
   </g>
-  <rect x="430" y="72" width="340" height="108" rx="16" fill="none" stroke="#f2d9cf" stroke-width="1.5" opacity="0.85">
-    <animate attributeName="opacity" values="0.85;0.4;0.85" dur="5s" repeatCount="indefinite"/>
-  </rect>
-  <text x="600" y="122" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="42" fill="#fff7f2" letter-spacing="4">MENOCARE UI KIT</text>
-  <text x="600" y="155" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#f0c9bb">componentes que brilham no escuro · motion com intenção</text>
-  <rect x="525" y="192" width="150" height="34" rx="17" fill="#f2d9cf">
-    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -3; 0 0" dur="3s" repeatCount="indefinite"/>
-  </rect>
-  <text x="600" y="215" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#571c33">abra o kit ↓</text>
+  <rect width="1200" height="320" rx="18" fill="none" stroke="#64428c" stroke-opacity="0.35"/>
 </svg>

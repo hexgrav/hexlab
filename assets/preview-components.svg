@@ -1,10 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="210" viewBox="0 0 800 210" role="img" aria-label="Components · 49">
-  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#181226"/><stop offset="1" stop-color="#6a4b8a"/></linearGradient></defs>
-  <rect width="800" height="210" fill="url(#g)"/>
-  <circle cx="120" cy="70" r="46" fill="#ffffff" opacity="0.18"><animate attributeName="cx" values="120;170;120" dur="7s" repeatCount="indefinite"/></circle>
-  <circle cx="680" cy="150" r="60" fill="#ffffff" opacity="0.12"><animate attributeName="cy" values="150;120;150" dur="8s" repeatCount="indefinite"/></circle>
-  <rect x="70" y="120" width="90" height="52" rx="12" fill="#ffffff" opacity="0.9"><animateTransform attributeName="transform" type="translate" values="0 0; 0 -6; 0 0" dur="3s" repeatCount="indefinite"/></rect>
-  <rect x="640" y="50" width="90" height="52" rx="12" fill="#ffffff" opacity="0.75"><animateTransform attributeName="transform" type="translate" values="0 0; 0 6; 0 0" dur="3.5s" repeatCount="indefinite"/></rect>
-  <text x="400" y="102" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="bold" fill="#ffffff">Components · 49</text>
-  <text x="400" y="134" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#ffffff" opacity="0.85">cards, menus e galerias</text>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#241344"/><stop offset="1" stop-color="#7a4b9e"/></linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <clipPath id="f"><rect width="800" height="210" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#f)">
+    <rect width="800" height="210" fill="url(#g)"/>
+    <rect x="70" y="60" width="92" height="56" rx="12" fill="#ffffff" opacity="0.9"><animateTransform attributeName="transform" type="translate" values="0 0; 0 -7; 0 0" dur="4s" begin="0s" repeatCount="indefinite"/></rect>
+    <rect x="640" y="55" width="92" height="56" rx="12" fill="#ffffff" opacity="0.9"><animateTransform attributeName="transform" type="translate" values="0 0; 0 -7; 0 0" dur="4s" begin="0.7s" repeatCount="indefinite"/></rect>
+    <rect x="655" y="130" width="92" height="56" rx="12" fill="#ffffff" opacity="0.9"><animateTransform attributeName="transform" type="translate" values="0 0; 0 -7; 0 0" dur="4s" begin="1.4s" repeatCount="indefinite"/></rect>
+    
+    <rect x="-220" y="0" width="200" height="210" fill="url(#sheen)"><animate attributeName="x" values="-220;860" dur="6s" repeatCount="indefinite"/></rect>
+    <text x="400" y="100" text-anchor="middle" font-family="'DM Sans', Arial, sans-serif" font-size="33" font-weight="bold" fill="#ffffff">Components · 49</text>
+    <text x="400" y="132" text-anchor="middle" font-family="'Instrument Serif', Georgia, serif" font-style="italic" font-size="19" fill="#ffffff" opacity="0.9">cards, menus e galerias</text>
+  </g>
+  <rect width="800" height="210" rx="14" fill="none" stroke="#ffffff" stroke-opacity="0.18"/>
 </svg>

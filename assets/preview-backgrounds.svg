@@ -1,10 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="210" viewBox="0 0 800 210" role="img" aria-label="Backgrounds · 69">
-  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b1220"/><stop offset="1" stop-color="#8a4b3a"/></linearGradient></defs>
-  <rect width="800" height="210" fill="url(#g)"/>
-  <circle cx="120" cy="70" r="46" fill="#ffffff" opacity="0.18"><animate attributeName="cx" values="120;170;120" dur="7s" repeatCount="indefinite"/></circle>
-  <circle cx="680" cy="150" r="60" fill="#ffffff" opacity="0.12"><animate attributeName="cy" values="150;120;150" dur="8s" repeatCount="indefinite"/></circle>
-  <rect x="70" y="120" width="90" height="52" rx="12" fill="#ffffff" opacity="0.9"><animateTransform attributeName="transform" type="translate" values="0 0; 0 -6; 0 0" dur="3s" repeatCount="indefinite"/></rect>
-  <rect x="640" y="50" width="90" height="52" rx="12" fill="#ffffff" opacity="0.75"><animateTransform attributeName="transform" type="translate" values="0 0; 0 6; 0 0" dur="3.5s" repeatCount="indefinite"/></rect>
-  <text x="400" y="102" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="bold" fill="#ffffff">Backgrounds · 69</text>
-  <text x="400" y="134" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#ffffff" opacity="0.85">fundos vivos e sutis</text>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b1544"/><stop offset="1" stop-color="#64428c"/></linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <clipPath id="f"><rect width="800" height="210" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#f)">
+    <rect width="800" height="210" fill="url(#g)"/>
+    
+    <path d="M0 150 Q 75 118 150 150 T 300 150 T 450 150 T 600 150 T 750 150 T 900 150 T 1050 150 V210 H0 Z" fill="#ffffff" opacity="0.16">
+      <animateTransform attributeName="transform" type="translate" values="0 0; -300 0" dur="12s" repeatCount="indefinite"/></path>
+    <path d="M0 176 Q 75 148 150 176 T 300 176 T 450 176 T 600 176 T 750 176 T 900 176 T 1050 176 V210 H0 Z" fill="#E07A5F" opacity="0.35">
+      <animateTransform attributeName="transform" type="translate" values="-150 0; 150 0" dur="17s" repeatCount="indefinite"/></path>
+    <circle cx="130" cy="60" r="52" fill="#ffffff" opacity="0.14"><animate attributeName="cx" values="130;180;130" dur="9s" repeatCount="indefinite"/></circle>
+    <rect x="-220" y="0" width="200" height="210" fill="url(#sheen)"><animate attributeName="x" values="-220;860" dur="6s" repeatCount="indefinite"/></rect>
+    <text x="400" y="100" text-anchor="middle" font-family="'DM Sans', Arial, sans-serif" font-size="33" font-weight="bold" fill="#ffffff">Backgrounds · 69</text>
+    <text x="400" y="132" text-anchor="middle" font-family="'Instrument Serif', Georgia, serif" font-style="italic" font-size="19" fill="#ffffff" opacity="0.9">fundos vivos e sutis</text>
+  </g>
+  <rect width="800" height="210" rx="14" fill="none" stroke="#ffffff" stroke-opacity="0.18"/>
 </svg>

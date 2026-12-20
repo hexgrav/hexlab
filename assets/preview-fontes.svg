@@ -1,12 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Preview de fontes do kit">
-  <rect width="1000" height="300" fill="#1d0f16"/>
-  <text x="40" y="48" font-family="'DM Sans', Arial, sans-serif" font-size="30" fill="#fff7f2">DM Sans — títulos limpos e modernos</text>
-  <text x="40" y="80" font-family="'DM Sans', Arial, sans-serif" font-size="14" fill="#cbb3ab">AaBbCc 0123456789 · usada na demo particle-rays</text>
-  <line x1="40" y1="100" x2="960" y2="100" stroke="#5b3546" stroke-width="1"/>
-  <text x="40" y="148" font-family="'Instrument Serif', Georgia, serif" font-style="italic" font-size="32" fill="#f0c9bb">Instrument Serif — elegância editorial</text>
-  <text x="40" y="178" font-family="'Instrument Serif', Georgia, serif" font-size="15" fill="#cbb3ab">AaBbCc 0123456789 · pares com DM Sans</text>
-  <line x1="40" y1="198" x2="960" y2="198" stroke="#5b3546" stroke-width="1"/>
-  <text x="40" y="244" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" fill="#fff7f2">Inter — texto de interface, legível em tudo</text>
-  <text x="40" y="272" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#cbb3ab">AaBbCc 0123456789 · fallback Segoe UI / system-ui na demo Menocare</text>
-  <circle cx="940" cy="42" r="5" fill="#f0a38a"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.5s" repeatCount="indefinite"/></circle>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-label="Preview de fontes do kit">
+  <defs>
+    <linearGradient id="bgf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#170d24"/><stop offset="1" stop-color="#64428c"/></linearGradient>
+    <clipPath id="ff"><rect width="1000" height="320" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#ff)">
+    <rect width="1000" height="320" fill="url(#bgf)"/>
+    <path d="M0 268 Q 75 238 150 268 T 300 268 T 450 268 T 600 268 T 750 268 T 900 268 T 1050 268 T 1200 268 V320 H0 Z" fill="#E07A5F" opacity="0.30">
+      <animateTransform attributeName="transform" type="translate" values="0 0; -300 0" dur="14s" repeatCount="indefinite"/>
+    </path>
+    <circle cx="920" cy="52" r="46" fill="#E07A5F" opacity="0.35"><animate attributeName="opacity" values="0.35;0.12;0.35" dur="5s" repeatCount="indefinite"/></circle>
+    <text x="44" y="52" font-family="'DM Sans', Arial, sans-serif" font-size="13" letter-spacing="4" fill="#C9B8E8">FONTES REAIS DAS DEMOS</text>
+    <text x="44" y="102" font-family="'DM Sans', Arial, sans-serif" font-weight="bold" font-size="34" fill="#FBF9FC">DM Sans — títulos limpos e modernos</text>
+    <text x="44" y="128" font-family="'DM Sans', Arial, sans-serif" font-size="15" fill="#D8C9E8">AaBbCc 0123456789 · usada na demo particle-rays</text>
+    <line x1="44" y1="152" x2="956" y2="152" stroke="#ffffff" stroke-opacity="0.16"/>
+    <text x="44" y="202" font-family="'Instrument Serif', Georgia, serif" font-style="italic" font-size="36" fill="#F2EDE8">Instrument Serif — elegância editorial</text>
+    <text x="44" y="228" font-family="'Instrument Serif', Georgia, serif" font-size="16" fill="#D8C9E8">AaBbCc 0123456789 · pares com DM Sans</text>
+    <line x1="44" y1="252" x2="956" y2="252" stroke="#ffffff" stroke-opacity="0.16"/>
+    <text x="44" y="292" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="21" fill="#FBF9FC">Inter — texto de interface, legível em tudo</text>
+  </g>
+  <rect width="1000" height="320" rx="16" fill="none" stroke="#64428c" stroke-opacity="0.4"/>
 </svg>
