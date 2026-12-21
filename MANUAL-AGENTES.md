@@ -1,6 +1,8 @@
 ﻿# Manual rápido para agentes (IA / devs)
 
-> Leia isto primeiro. Objetivo: entender o kit em 2 minutos e entregar sem quebrar nada.
+> **Comece por [`AGENTS.md`](AGENTS.md)**: é o guia de entrada de 3 minutos (mapa, regras, GSAP, texturas, comandos e checklist). Este arquivo aprofunda fluxos, fontes e licenças.
+>
+> Objetivo: entender o kit em 2 minutos e entregar sem quebrar nada.
 
 ## Ativação rápida: palavra-chave H7-KIT
 
@@ -34,23 +36,34 @@ Nao é um pacote npm. É um arsenal para copiar/colar com critério.
 
 ```text
 menocare-ui-kit/
-|-- assets/                         imagens animadas do README
+|-- AGENTS.md                       <- COMECE AQUI: guia de 3 min para qualquer IA/agente
+|-- MANUAL-AGENTES.md               <- este manual (fluxos, fontes, licencas)
+|-- README.md                       <- vitrine + mapa rapido
+|-- assets/                         imagens e previews do README
 |-- docs/
-|     |-- ESTRUTURA.md              arvore completa
+|     |-- GALERIAS-ESTUDO.md        os 6 portoes antes de codar (Rebrand, Design Spells, CTA...)
+|     |-- SKILLS-ESTUDO-4REPOS.md   Jakub, Elaya, Garden, MengTo
+|     |-- AWWWARDS-PADRAO.md        playbook do que separa premiado de template
+|     |-- GSAP-PLUGINS.md           estudo dos 25 plugins + nucleo + eases + React
+|     |-- STACK-REAL-MAXIMA.md      stack, pipeline e performance
+|     |-- ESTUDO-SITES-SOTM.md      31 Sites of the Month analisados
+|     |-- REPOS-NECESSARIOS.md      repos e ferramentas essenciais
+|     |-- ESTRUTURA.md              arvore de pastas
 |     |-- CATALOGO.md               os 241 componentes, com caminho
 |     `-- FONTES-E-PREVIEW.md       fontes usadas + previews
 |-- biblioteca/
-|     |-- componentes/react-bits/   js-css | ts-css | js-tailwind | ts-tailwind
-|     `-- skills/
-|           |-- gsap-skills/
-|           |-- motion-design-skill/
-|           |-- unslop/
-|           `-- img2threejs/
+|     |-- componentes/react-bits/   js-css | ts-css | js-tailwind | ts-tailwind | sounds
+|     |-- skills/                   gsap-skills, motion-design-skill, unslop, img2threejs,
+|     |                             jakubkrehel, elayadesign, garden-skills, mengto
+|     |-- texturas/polyhaven/       texturas PBR CC0 (rock_face, dark_rock_02) + README
+|     `-- referencias-webgl/        6 repos reais de estudo (Three.js/WebGL)
 |-- exemplos/
-|     |-- menocare-site/
-|     `-- particle-rays-demo/
-|-- README.md
-`-- MANUAL-AGENTES.md (este arquivo)
+|     |-- menocare-site/            landing Menocare (Silk + DodgeField)
+|     |-- particle-rays-demo/       laboratorio (ParticleRays + NeonGlyphs + GSAP)
+|     |-- hexcorp-security-demo/    demo Hexcorp Security
+|     |-- site-do-zero/             demo estilo site premiado
+|     `-- gsap-plugins-lab/         lab com 18 plugins GSAP rodando (HTML puro, offline)
+`-- .gitignore
 ```
 
 ## Como escolher a variante do React Bits
@@ -108,6 +121,8 @@ Previews animados por categoria: `assets/preview-*.svg` (tambem no README).
 - **3D fiel a imagem**: usar `biblioteca/skills/img2threejs/` (analisar -> spec -> passes -> comparar). Lado oculto = hipotese.
 
 ## O que NAO fazer
+
+> Regras completas (as 10 que nao se quebram) e checklist de entrega: [`AGENTS.md`](AGENTS.md).
 
 - Nao empilhar efeitos competindo no mesmo bloco.
 - Nao ignorar `prefers-reduced-motion`.

@@ -1,5 +1,7 @@
 # Estrutura do kit (pastas dentro de pastas)
 
+> Mapa resumido. A arvore atualizada, com texturas, referencias WebGL, novos docs e exemplos, esta em [`AGENTS.md`](../AGENTS.md).
+
 ```text
 menocare-ui-kit/
 |

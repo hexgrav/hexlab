@@ -39,6 +39,7 @@ flowchart LR
 | `docs/STACK-REAL-MAXIMA.md` | Stack + pipeline + performance | Receita para sites imersivos |
 | `docs/ESTUDO-SITES-SOTM.md` | 31 SOTM estudados | Saber o que os premiados repetem |
 | `docs/REPOS-NECESSARIOS.md` | Lista de repos essenciais | Instalar o que importa |
+| `AGENTS.md` | Guia de entrada para IAs e agentes (3 min) | Onboarding rápido e regras |
 | `docs/GSAP-PLUGINS.md` | Todos os plugins do GSAP (25) + núcleo + eases + React | Saber qual usar, como e quando |
 | `exemplos/gsap-plugins-lab/` | Lab com 18 plugins rodando (HTML puro) | Ver o motion funcionando sem build |
 | `exemplos/` | Demos reais | Ponto de partida |
@@ -173,7 +174,12 @@ npm run dev
 
 ## Para agentes / IA
 
-Leia [MANUAL-AGENTES.md](MANUAL-AGENTES.md) antes de mexer.
+Leia [**AGENTS.md**](AGENTS.md) antes de mexer: guia de entrada de 3 minutos com mapa, 10 regras, GSAP, texturas, comandos e checklist. O [MANUAL-AGENTES.md](MANUAL-AGENTES.md) aprofunda fluxos, fontes e licenças.
+
+```text
+H7-KIT: use o repo menocare-ui-kit. Leia AGENTS.md, escolha 1 heroi em
+biblioteca/componentes/react-bits/js-css, anime com GSAP e respeite prefers-reduced-motion.
+```
 
 ## Licenças e uso
 
