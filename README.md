@@ -35,6 +35,7 @@ flowchart LR
 | `biblioteca/componentes/react-bits/` | 241 componentes (4 variantes) | Hero, fundo, texto, microinteração |
 | `biblioteca/skills/` | GSAP, motion, unslop, img2threejs | Fazer certo: timing, scroll, polimento, 3D |
 | `biblioteca/referencias-webgl/` | 6 repos de estudo (Awwwards/3D) | Aprender padrões reais de implementação |
+| `biblioteca/texturas/` | Texturas PBR CC0 (Poly Haven) + guia | Rochas/pedras com textura real no 3D |
 | `docs/STACK-REAL-MAXIMA.md` | Stack + pipeline + performance | Receita para sites imersivos |
 | `docs/ESTUDO-SITES-SOTM.md` | 31 SOTM estudados | Saber o que os premiados repetem |
 | `docs/REPOS-NECESSARIOS.md` | Lista de repos essenciais | Instalar o que importa |
@@ -89,6 +90,19 @@ flowchart LR
 - [Shopify Editions Winter 2026](https://www.shopify.com/editions/winter2026) — narrativa em capítulos.
 - [Ethiack](https://ethiack.com/) — B2B claro (ver/testar/agir) com prova.
 - [Awwwards SOTM](https://www.awwwards.com/websites/sites_of_the_month/) — padrão de excelência.
+
+## Texturas PBR (sempre à mão)
+
+- `biblioteca/texturas/polyhaven/` — `dark_rock_02` e `rock_face` (diff, normal, rough 1k, **CC0**).
+- Guia e fontes para baixar mais: [`biblioteca/texturas/README.md`](biblioteca/texturas/README.md) (Poly Haven, ambientCG, glTF-Sample-Assets, three.js).
+
+```js
+const diff = loader.load('/textures/rock_face_diff_1k.jpg')
+diff.colorSpace = THREE.SRGBColorSpace
+const mat = new THREE.MeshStandardMaterial({ map: diff, normalMap: nor, roughnessMap: rough })
+```
+
+![HexGrave — pedras com textura e cruz de luz](assets/preview-hexgrave.png)
 
 ## Preview animado por categoria
 
