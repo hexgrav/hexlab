@@ -1,0 +1,17 @@
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; padding: 0; }
+
+html { -webkit-text-size-adjust: 100%; scroll-behavior: auto; }
+body { min-height: 100vh; line-height: 1.5; }
+
+img, picture, video, canvas, svg { display: block; max-width: 100%; height: auto; }
+
+button, input, select, textarea { font: inherit; color: inherit; }
+
+ul, ol { list-style: none; }
+
+a { color: inherit; text-decoration: none; }
+
+button { background: none; border: none; cursor: pointer; }
+
+::selection { background: var(--brown); color: var(--cream); }

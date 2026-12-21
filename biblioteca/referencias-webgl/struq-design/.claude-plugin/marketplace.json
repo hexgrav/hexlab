@@ -1,0 +1,16 @@
+{
+  "name": "struq",
+  "owner": {
+    "name": "Struq",
+    "url": "https://struq.app"
+  },
+  "description": "Struq: award-tier web design for coding agents.",
+  "plugins": [
+    {
+      "name": "struq",
+      "source": "./",
+      "description": "Award-tier web design for coding agents.",
+      "repository": "https://github.com/struqapp/struq-design"
+    }
+  ]
+}

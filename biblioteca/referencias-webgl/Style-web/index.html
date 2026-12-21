@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VORTEX STUDIO — Architectural &amp; Spatial Design</title>
+    <meta
+      name="description"
+      content="VORTEX STUDIO crafts futuristic monoliths, computational facades, and luminous spatial architecture."
+    >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <!-- 1. Preloader Reveal -->
+    <div id="preloader" class="preloader" aria-live="polite" aria-label="Loading experience">
+      <div class="preloader-inner">
+        <div class="preloader-meta">
+          <span>VORTEX STUDIO</span>
+          <span>SPATIAL COMPUTATION // 01</span>
+        </div>
+        <div class="preloader-counter-wrap">
+          <span id="preloader-counter" class="preloader-counter">00%</span>
+        </div>
+        <div class="preloader-track" aria-hidden="true">
+          <div id="preloader-bar" class="preloader-bar"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fixed Top Navigation -->
+    <header id="site-nav" class="site-nav">
+      <a href="#hero" class="nav-brand" data-scroll-to="#hero">VORTEX</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#kinetic-section" class="nav-link" data-scroll-to="#kinetic-section">Vision</a>
+        <a href="#carousel-section" class="nav-link" data-scroll-to="#carousel-section">Works</a>
+        <a href="#metrics-section" class="nav-link" data-scroll-to="#metrics-section">Metrics</a>
+        <a href="#contact" class="nav-link" data-scroll-to="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="smooth-wrapper" class="page-main">
+      <!-- 2. Hero Section — Fluted-Glass WebGL Shader -->
+      <section id="hero" class="hero-section" aria-label="Vortex Studio Hero">
+        <canvas id="hero-canvas" class="hero-canvas" aria-hidden="true"></canvas>
+        <div class="hero-vignette" aria-hidden="true"></div>
+
+        <div class="hero-content">
+          <p class="hero-eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            45.4642° N, 9.1900° E — COMPUTATIONAL MONOLITHS
+          </p>
+
+          <h1 class="hero-title">
+            <span class="line-mask">
+              <span class="line-inner">
+                <span class="font-grotesk">ARCHITECTURE</span>
+                <span class="font-serif-italic">of the</span>
+              </span>
+            </span>
+            <span class="line-mask">
+              <span class="line-inner">
+                <span class="font-serif">UNSEEN</span>
+                <span class="font-grotesk">VOLUME</span>
+              </span>
+            </span>
+          </h1>
+
+          <div class="hero-footer-row">
+            <p class="hero-lead">
+              Sculpting light, tension, and fluted optics into civic-scale landmarks across five continents.
+            </p>
+            <a href="#kinetic-section" class="scroll-indicator" data-scroll-to="#kinetic-section">
+              <span class="scroll-label">SCROLL TO EXPLORE</span>
+              <span class="scroll-line" aria-hidden="true"></span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Stepped Venetian-Blind Section Wipe -->
+      <section id="wipe-transition" class="wipe-section" aria-hidden="true">
+        <div id="wipe-bars" class="wipe-bars">
+          <div class="wipe-bar" data-width="100" data-offset="0"></div>
+          <div class="wipe-bar" data-width="92" data-offset="8"></div>
+          <div class="wipe-bar" data-width="84" data-offset="0"></div>
+          <div class="wipe-bar" data-width="96" data-offset="4"></div>
+          <div class="wipe-bar" data-width="78" data-offset="14"></div>
+          <div class="wipe-bar" data-width="90" data-offset="0"></div>
+          <div class="wipe-bar" data-width="86" data-offset="10"></div>
+          <div class="wipe-bar" data-width="95" data-offset="2"></div>
+          <div class="wipe-bar" data-width="88" data-offset="12"></div>
+          <div class="wipe-bar" data-width="100" data-offset="0"></div>
+        </div>
+      </section>
+
+      <!-- 4. Kinetic Typography + Inline Media Expansion (Light Section) -->
+      <section id="kinetic-section" class="kinetic-section" aria-label="Spatial Philosophy">
+        <svg
+          class="kinetic-svg"
+          viewBox="0 0 1440 720"
+          fill="none"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+        >
+          <path
+            id="kinetic-svg-path"
+            class="kinetic-svg-path"
+            d="M -40 540 C 260 540, 340 160, 720 160 C 1100 160, 1180 540, 1480 540 M 240 660 Q 720 60, 1200 660"
+          />
+        </svg>
+
+        <div class="kinetic-inner">
+          <div class="kinetic-meta">
+            <span>[ 02 — SPATIAL EXPANSION ]</span>
+            <span>REFRACTIVE TOPOLOGY · 2026</span>
+          </div>
+
+          <div class="kinetic-headline-row">
+            <span id="kinetic-word-left" class="kinetic-word kinetic-word-left">SHAPING</span>
+            <div id="inline-media" class="inline-media">
+              <img
+                id="inline-media-img"
+                class="inline-media-img"
+                src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1200&q=85"
+                alt="Monolithic brutalist architectural atrium bathed in directional light"
+              >
+            </div>
+            <span id="kinetic-word-right" class="kinetic-word kinetic-word-right">SPACE</span>
+          </div>
+
+          <p class="kinetic-caption">
+            Every threshold opens like an aperture—compressing horizon lines until mass gives way to light.
+          </p>
+        </div>
+      </section>
+
+      <!-- 5. Pinned 3D Perspective Card Carousel (Dark Section) -->
+      <section id="carousel-section" class="carousel-section" aria-label="Selected Works">
+        <div class="carousel-header">
+          <div class="carousel-heading-group">
+            <span class="section-tag">[ 03 — SELECTED MONOLITHS ]</span>
+            <h2 class="carousel-title">Spatial Archive</h2>
+          </div>
+          <div class="carousel-progress-wrap">
+            <span id="carousel-counter" class="carousel-counter">01 / 05</span>
+            <div class="carousel-progress-track" aria-hidden="true">
+              <div id="carousel-progress-fill" class="carousel-progress-fill"></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="carousel-stage" class="carousel-stage">
+          <article class="project-card" data-index="0">
+            <div class="card-media">
+              <img
+                src="https://images.unsplash.com/photo-1486325212027-8081e485255e?auto=format&fit=crop&w=1000&q=80"
+                alt="Helios Pavilion cantilevers in Milan"
+              >
+            </div>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="card-number">01</span>
+                <span class="card-location">MILAN · 2026</span>
+              </div>
+              <h3 class="card-title">Helios Atrium</h3>
+              <p class="card-desc">Fluted borosilicate fins calibrating solar incidence across a 64-meter civic void.</p>
+            </div>
+          </article>
+
+          <article class="project-card" data-index="1">
+            <div class="card-media">
+              <img
+                src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1000&q=80"
+                alt="Kurogane Spire concrete geometry in Tokyo"
+              >
+            </div>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="card-number">02</span>
+                <span class="card-location">TOKYO · 2025</span>
+              </div>
+              <h3 class="card-title">Kurogane Spire</h3>
+              <p class="card-desc">Tensioned basalt exoskeleton engineered for zero-column gallery spans.</p>
+            </div>
+          </article>
+
+          <article class="project-card" data-index="2">
+            <div class="card-media">
+              <img
+                src="https://images.unsplash.com/photo-1479839672679-a46483c0e7c8?auto=format&fit=crop&w=1000&q=80"
+                alt="Aether Conservatory glass canopy in Zurich"
+              >
+            </div>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="card-number">03</span>
+                <span class="card-location">ZURICH · 2025</span>
+              </div>
+              <h3 class="card-title">Aether Conservatory</h3>
+              <p class="card-desc">Parametric rib vault filtering alpine daylight into acoustic micro-chambers.</p>
+            </div>
+          </article>
+
+          <article class="project-card" data-index="3">
+            <div class="card-media">
+              <img
+                src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1000&q=80"
+                alt="Vespera Monolith tower facade in Reykjavik"
+              >
+            </div>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="card-number">04</span>
+                <span class="card-location">REYKJAVIK · 2024</span>
+              </div>
+              <h3 class="card-title">Vespera Monolith</h3>
+              <p class="card-desc">Geothermal thermal-mass cultural center sculpted from volcanic aggregate.</p>
+            </div>
+          </article>
+
+          <article class="project-card" data-index="4">
+            <div class="card-media">
+              <img
+                src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1000&q=80"
+                alt="Solstice Observatory architectural elevation"
+              >
+            </div>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="card-number">05</span>
+                <span class="card-location">ATACAMA · 2026</span>
+              </div>
+              <h3 class="card-title">Solstice Observatory</h3>
+              <p class="card-desc">Desert horizon aperture aligned to equinox light corridors and wind acoustics.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 6. Scroll-Scrubbed Metrics, Dense Bar Chart & Footer -->
+      <section id="metrics-section" class="metrics-section" aria-label="Studio Metrics">
+        <div class="metrics-container">
+          <div class="metrics-header">
+            <span class="section-tag">[ 04 — QUANTIFIED PRECISION ]</span>
+            <h2 class="metrics-heading">Engineered at Civic Scale</h2>
+          </div>
+
+          <div class="metrics-grid">
+            <div class="metric-card">
+              <span
+                class="metric-value"
+                data-counter
+                data-target="4.8"
+                data-decimals="1"
+                data-prefix="$"
+                data-suffix="B"
+              >$0.0B</span>
+              <span class="metric-label">Commissioned Project Value</span>
+            </div>
+            <div class="metric-card">
+              <span
+                class="metric-value"
+                data-counter
+                data-target="98.6"
+                data-decimals="1"
+                data-prefix=""
+                data-suffix="%"
+              >0.0%</span>
+              <span class="metric-label">Structural Material Efficiency</span>
+            </div>
+            <div class="metric-card">
+              <span
+                class="metric-value"
+                data-counter
+                data-target="142"
+                data-decimals="0"
+                data-prefix=""
+                data-suffix=""
+              >0</span>
+              <span class="metric-label">Completed Global Landmarks</span>
+            </div>
+          </div>
+
+          <div class="chart-panel">
+            <div class="chart-panel-head">
+              <span>STRUCTURAL LOAD &amp; ACOUSTIC RESONANCE SPECTRUM</span>
+              <span class="chart-panel-meta">48 HARMONIC NODES // LIVE SCRUB</span>
+            </div>
+            <div id="dense-bar-chart" class="dense-bar-chart" aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>
+
+      <footer id="contact" class="site-footer">
+        <div class="footer-inner">
+          <div class="footer-top">
+            <div class="footer-cta-block">
+              <span class="section-tag">[ 05 — COMMISSION ]</span>
+              <h2 class="footer-headline">
+                Let us shape your next <span class="font-serif-italic">landmark.</span>
+              </h2>
+            </div>
+            <button id="open-project-modal" class="cta-button" type="button">
+              <span>Start a Project</span>
+              <span class="cta-arrow" aria-hidden="true">↗</span>
+            </button>
+          </div>
+
+          <div class="footer-wordmark-wrap" aria-hidden="true">
+            <span class="footer-wordmark">VORTEX STUDIO</span>
+          </div>
+
+          <div class="footer-bottom">
+            <span>© 2026 VORTEX STUDIO. ALL RIGHTS RESERVED.</span>
+            <span>MILAN · TOKYO · ZURICH</span>
+            <a href="#hero" class="footer-top-link" data-scroll-to="#hero">BACK TO TOP ↑</a>
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <!-- Accessible Start a Project Modal -->
+    <div
+      id="project-modal"
+      class="modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      hidden
+    >
+      <div class="modal-panel">
+        <div class="modal-header">
+          <div>
+            <span class="section-tag">[ PROJECT COMMISSION ]</span>
+            <h2 id="modal-title" class="modal-title">Start a Project</h2>
+          </div>
+          <button
+            id="close-project-modal"
+            class="modal-close"
+            type="button"
+            aria-label="Close project inquiry modal"
+          >
+            ✕
+          </button>
+        </div>
+
+        <form id="project-form" class="modal-form" novalidate>
+          <div class="form-field">
+            <label for="client-name">Your Name</label>
+            <input
+              id="client-name"
+              name="name"
+              type="text"
+              placeholder="Elena Rostova"
+              required
+            >
+          </div>
+
+          <div class="form-field">
+            <label for="client-email">Work Email</label>
+            <input
+              id="client-email"
+              name="email"
+              type="email"
+              placeholder="elena@institution.org"
+              required
+            >
+          </div>
+
+          <div class="form-field">
+            <label for="project-typology">Architectural Typology</label>
+            <select id="project-typology" name="typology">
+              <option value="Cultural Pavilion">Cultural Pavilion</option>
+              <option value="Civic Landmark">Civic Landmark</option>
+              <option value="Spatial Installation">Spatial Installation</option>
+              <option value="Private Monolith">Private Monolith</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="project-brief">Spatial Brief</label>
+            <textarea
+              id="project-brief"
+              name="brief"
+              rows="3"
+              placeholder="Site location, target scale, and timeline..."
+              required
+            ></textarea>
+          </div>
+
+          <p id="form-error" class="form-error" role="alert" hidden></p>
+
+          <button type="submit" class="modal-submit">Transmit Brief</button>
+        </form>
+
+        <div id="modal-confirmation" class="modal-confirmation" hidden>
+          <span class="confirmation-badge">TRANSMISSION CONFIRMED</span>
+          <h3 class="confirmation-title">We have received your architectural brief.</h3>
+          <p id="confirmation-summary" class="confirmation-summary"></p>
+          <button id="confirmation-done" class="modal-submit" type="button">Return to Studio</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.min.js"></script>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

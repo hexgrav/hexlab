@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#FAF5EE" />
+    <meta name="description" content="Humble Rose — cocina botánica mediterránea en Barcelona. Flores comestibles, hierbas silvestres, vino biodinámico. Diez comensales por servicio." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Humble Rose · Cocina botánica mediterránea</title>
+  </head>
+  <body>
+    <a href="#main" class="skip">Saltar al contenido</a>
+
+    <header class="site-header" data-header>
+      <div class="site-header__wordmark">
+        <span data-wordmark>Humble Rose</span>
+      </div>
+      <nav class="site-header__nav" aria-label="Navegación principal">
+        <a href="#manifesto">Manifiesto</a>
+        <a href="#carta">Carta</a>
+        <a href="#historia">Historia</a>
+        <a href="#galeria">Galería</a>
+        <a href="#reservas" class="cta-inline">Reservar</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- HERO -->
+      <section id="hero" class="hero">
+        <canvas id="petal-canvas" aria-hidden="true"></canvas>
+        <div class="hero__inner">
+          <p class="eyebrow" data-eyebrow>Barcelona · 2026</p>
+          <h1 class="hero__title" data-hero-title>Humble Rose</h1>
+          <p class="hero__kicker" data-hero-kicker>Cocina botánica mediterránea</p>
+          <p class="hero__sub" data-hero-sub>
+            Flores comestibles, hierbas silvestres, vino biodinámico.<br />
+            Diez comensales por servicio.
+          </p>
+          <a href="#reservas" class="cta" data-hero-cta>
+            <span>Reservar mesa</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20">
+              <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+        <div class="hero__scroll-hint" aria-hidden="true">
+          <span>Desliza</span>
+          <span class="line"></span>
+        </div>
+      </section>
+
+      <!-- MANIFESTO -->
+      <section id="manifesto" class="manifesto" data-pinned>
+        <div class="manifesto__inner">
+          <p class="eyebrow">Manifiesto</p>
+          <blockquote class="manifesto__quote" data-manifesto-quote>
+            «Cocinamos lo que el huerto entrega esa mañana. Nada más.»
+          </blockquote>
+          <div class="manifesto__panels">
+            <article class="manifesto__panel" data-manifesto-panel>
+              <h3>Temporada</h3>
+              <p>
+                La carta cambia con la luna. Cada plato responde al momento exacto
+                en el que el cebollino florece, el hinojo silvestre se vuelve dulce
+                o la rosa damascena alcanza su perfume.
+              </p>
+            </article>
+            <article class="manifesto__panel" data-manifesto-panel>
+              <h3>Tierra</h3>
+              <p>
+                Trabajamos con cinco huertos en un radio de treinta kilómetros.
+                Conocemos a quien cultiva, a quien recolecta, a quien fermenta.
+                Una cocina es también un mapa.
+              </p>
+            </article>
+            <article class="manifesto__panel" data-manifesto-panel>
+              <h3>Fuego lento</h3>
+              <p>
+                Servimos cuando el plato está listo, no cuando el reloj lo manda.
+                Reservar en Humble Rose es aceptar un ritmo: tres horas, sin prisa,
+                con la luz cayendo.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- MENU -->
+      <section id="carta" class="menu">
+        <header class="menu__head">
+          <p class="eyebrow">La carta</p>
+          <h2 class="menu__title" data-menu-title>La carta cambia con la luna</h2>
+          <p class="menu__lede">
+            Menú degustación de nueve pases · 95€ por persona ·
+            <em>Maridaje biodinámico</em> opcional 55€.
+          </p>
+        </header>
+
+        <ul class="menu__list" data-menu-list>
+          <li class="menu-row" data-menu-row data-image="https://images.unsplash.com/photo-1547573854-74d2a71d0826?w=800&q=80">
+            <div class="menu-row__text">
+              <h3 class="menu-row__name">Tartar de remolacha y rosa damascena</h3>
+              <p class="menu-row__desc">Yema curada, vinagre de saúco, oxalis.</p>
+            </div>
+            <span class="menu-row__price">22</span>
+          </li>
+          <li class="menu-row" data-menu-row data-image="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=800&q=80">
+            <div class="menu-row__text">
+              <h3 class="menu-row__name">Risotto de hinojo silvestre</h3>
+              <p class="menu-row__desc">Arroz Carnaroli, leche de almendra ahumada, polen.</p>
+            </div>
+            <span class="menu-row__price">26</span>
+          </li>
+          <li class="menu-row" data-menu-row data-image="https://images.unsplash.com/photo-1432139509613-5c4255815697?w=800&q=80">
+            <div class="menu-row__text">
+              <h3 class="menu-row__name">Lubina a la sal de algas</h3>
+              <p class="menu-row__desc">Salsa de hinojo marino, espárrago de mar, tomillo limonero.</p>
+            </div>
+            <span class="menu-row__price">34</span>
+          </li>
+          <li class="menu-row" data-menu-row data-image="https://images.unsplash.com/photo-1544025162-d76694265947?w=800&q=80">
+            <div class="menu-row__text">
+              <h3 class="menu-row__name">Cordero a la brasa con tomillo limonero</h3>
+              <p class="menu-row__desc">Lechazo de pasto, glasa de membrillo, cebolla quemada.</p>
+            </div>
+            <span class="menu-row__price">38</span>
+          </li>
+          <li class="menu-row" data-menu-row data-image="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=800&q=80">
+            <div class="menu-row__text">
+              <h3 class="menu-row__name">Helado de geranio y miel cruda</h3>
+              <p class="menu-row__desc">Crumble de avena tostada, pétalos confitados.</p>
+            </div>
+            <span class="menu-row__price">16</span>
+          </li>
+        </ul>
+
+        <p class="menu__footnote">
+          Carta vegetariana y celíaca disponible bajo aviso de 24h. Algunos platos
+          contienen flores y polen — avisa de alergias al reservar.
+        </p>
+      </section>
+
+      <!-- HISTORIA / CHEF -->
+      <section id="historia" class="chef">
+        <div class="chef__portrait">
+          <img
+            src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=900&q=80"
+            alt="Retrato de la chef Marta Aguilera en la cocina, mirando hacia abajo mientras emplata con pinzas."
+            width="900"
+            height="1200"
+            loading="lazy"
+            decoding="async"
+            data-parallax
+          />
+        </div>
+        <div class="chef__body">
+          <p class="eyebrow">Detrás del fogón</p>
+          <h2 class="chef__title" data-chef-title>
+            Una cocina escrita<br />en presente continuo.
+          </h2>
+          <p>
+            Marta Aguilera abrió Humble Rose en 2024, después de quince años entre
+            cocinas en Cataluña, Copenhague y el Periglón. Recolecta cada amanecer
+            en Cap de Creus: hinojo marino en marzo, romero en flor en mayo,
+            esparrago triguero en abril.
+          </p>
+          <p>
+            Su cocina es lo opuesto a la espectacularidad. Una sola mesa larga.
+            Sin manteles. Servicio compartido. La conversación pasa por encima
+            del fuego, no al revés.
+          </p>
+          <svg class="chef__divider" viewBox="0 0 600 8" aria-hidden="true">
+            <line x1="0" y1="4" x2="600" y2="4" stroke="currentColor" stroke-width="1.5" stroke-dasharray="600" stroke-dashoffset="600" data-chef-divider />
+          </svg>
+        </div>
+      </section>
+
+      <!-- GALLERY -->
+      <section id="galeria" class="gallery">
+        <header class="gallery__head">
+          <p class="eyebrow">El servicio</p>
+          <h2 class="gallery__title" data-gallery-title>Los detalles que no se cuentan</h2>
+        </header>
+        <div class="gallery__grid">
+          <figure class="gallery__tile gallery__tile--a" data-gallery-tile>
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900&q=80" alt="Mesa larga vestida con servilletas de lino y cubiertos de latón al atardecer." loading="lazy" decoding="async" width="900" height="1200" />
+          </figure>
+          <figure class="gallery__tile gallery__tile--b" data-gallery-tile>
+            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=900&q=80" alt="Vino tinto siendo servido en copa, luz cálida lateral." loading="lazy" decoding="async" width="900" height="1200" />
+          </figure>
+          <figure class="gallery__tile gallery__tile--c" data-gallery-tile>
+            <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?w=900&q=80" alt="Manojos de tomillo y romero recién cortados sobre tabla de madera." loading="lazy" decoding="async" width="900" height="1200" />
+          </figure>
+          <figure class="gallery__tile gallery__tile--d" data-gallery-tile>
+            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=900&q=80" alt="Interior del restaurante en penumbra cálida con velas." loading="lazy" decoding="async" width="900" height="1200" />
+          </figure>
+          <figure class="gallery__tile gallery__tile--e" data-gallery-tile>
+            <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=900&q=80" alt="Plato emplatado en cerámica artesana con flores comestibles." loading="lazy" decoding="async" width="900" height="1200" />
+          </figure>
+          <figure class="gallery__tile gallery__tile--f" data-gallery-tile>
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900&q=80" alt="Detalle de mano emplatando con pinzas largas sobre fondo oscuro." loading="lazy" decoding="async" width="900" height="1200" />
+          </figure>
+        </div>
+      </section>
+
+      <!-- RESERVAS -->
+      <section id="reservas" class="reservas">
+        <div class="reservas__inner">
+          <p class="eyebrow">Reservas</p>
+          <h2 class="reservas__title" data-reservas-title>
+            Diez sillas.<br />Dos servicios.
+          </h2>
+          <p class="reservas__lede" id="reservas-nota">
+            Reservas con 72h de antelación. Confirmamos por correo en menos de 24h.
+          </p>
+          <form class="reservas__form" action="mailto:reservas@humblerose.example" method="post">
+            <div class="field">
+              <label for="r-nombre">Nombre</label>
+              <input id="r-nombre" name="nombre" type="text" required autocomplete="name" />
+            </div>
+            <div class="field">
+              <label for="r-email">Correo</label>
+              <input id="r-email" name="email" type="email" required autocomplete="email" />
+            </div>
+            <div class="field field--row">
+              <div>
+                <label for="r-fecha">Fecha</label>
+                <input id="r-fecha" name="fecha" type="date" required />
+              </div>
+              <div>
+                <label for="r-comensales">Comensales</label>
+                <select id="r-comensales" name="comensales" required>
+                  <option value="2">2 personas</option>
+                  <option value="4">4 personas</option>
+                  <option value="6">6 personas</option>
+                  <option value="8">8 personas</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="r-notas">Notas</label>
+              <textarea id="r-notas" name="notas" rows="3" placeholder="Alergias, celebración, alguna preferencia..." aria-describedby="reservas-nota"></textarea>
+            </div>
+            <button type="submit" class="cta cta--submit" data-cta-submit>
+              <span>Enviar solicitud</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <!-- FOOTER -->
+      <footer id="footer" class="footer">
+        <div class="footer__wordmark" data-footer-wordmark>Humble Rose</div>
+        <div class="footer__cols">
+          <div>
+            <h4>Dirección</h4>
+            <p>Carrer dels Tallers, 14<br />08001 Barcelona</p>
+          </div>
+          <div>
+            <h4>Horario</h4>
+            <p>Mar–Sáb<br />20:00 y 22:30</p>
+          </div>
+          <div>
+            <h4>Contacto</h4>
+            <p>
+              <a href="tel:+34931234567">+34 931 23 45 67</a><br />
+              <a href="mailto:hola@humblerose.example">hola@humblerose.example</a><br />
+              <a href="https://instagram.com/humblerose" target="_blank" rel="noopener">@humblerose</a>
+            </p>
+          </div>
+          <div>
+            <h4>Créditos</h4>
+            <p>Diseño y código · 2026<br />Tipografía Space Grotesk + EB Garamond<br />Fotografía vía Unsplash</p>
+          </div>
+        </div>
+        <p class="footer__legal">© 2026 Humble Rose. Una cocina pequeña, en un sitio pequeño.</p>
+      </footer>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

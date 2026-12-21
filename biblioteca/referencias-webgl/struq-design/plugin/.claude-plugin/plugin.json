@@ -1,0 +1,24 @@
+{
+  "name": "struq",
+  "version": "0.6.0",
+  "description": "Websites at Awwwards Site of the Day and FWA level for coding agents: one idea, art direction, choreographed motion and real-time 3D, built through the Struq MCP from Struq's hardened blocks (preloaders, page transitions, heroes, WebGL backgrounds, showpieces, sections, footers) plus recipes for glass, light, shaders and scroll choreography.",
+  "author": {
+    "name": "Struq",
+    "url": "https://struq.app"
+  },
+  "homepage": "https://struq.app",
+  "repository": "https://github.com/struqapp/struq-design",
+  "license": "MIT",
+  "keywords": [
+    "design",
+    "web-design",
+    "gsap",
+    "lenis",
+    "three.js",
+    "awwwards",
+    "mcp",
+    "skill"
+  ],
+  "icon": "./icon.png",
+  "privacyPolicyUrl": "https://struq.app/privacy"
+}

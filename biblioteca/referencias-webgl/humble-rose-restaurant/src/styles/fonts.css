@@ -1,0 +1,43 @@
+/* Las @import de Google Fonts se hacen desde <link> en index.html para
+   no bloquear render. Este archivo asigna las variables CSS a los elementos. */
+
+body {
+  font-family: var(--font-body, var(--font-display));
+  font-family: var(--font-display);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--brown);
+  background: var(--cream);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  letter-spacing: var(--tracking-tight);
+  line-height: var(--lh-display);
+  color: var(--brown);
+}
+
+h1 { font-size: var(--fs-display-1); line-height: var(--lh-tight); }
+h2 { font-size: var(--fs-display-2); }
+h3 { font-size: var(--fs-h2); }
+h4 { font-size: var(--fs-h3); font-weight: 600; letter-spacing: var(--tracking-normal); }
+
+.eyebrow {
+  font-family: var(--font-display);
+  font-size: var(--fs-eyebrow);
+  font-weight: 500;
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: uppercase;
+  color: var(--brown);
+  opacity: 0.6;
+}
+
+em, .italic, blockquote {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+}
