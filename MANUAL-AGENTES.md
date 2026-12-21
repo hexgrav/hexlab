@@ -50,21 +50,31 @@ menocare-ui-kit/
 |     |-- REPOS-NECESSARIOS.md      repos e ferramentas essenciais
 |     |-- ESTRUTURA.md              arvore de pastas
 |     |-- CATALOGO.md               os 241 componentes, com caminho
-|     `-- FONTES-E-PREVIEW.md       fontes usadas + previews
+|     |-- FONTES-E-PREVIEW.md       fontes usadas + previews
+|     `-- acervo-awwwards-3d/      ACERVO AWWWARDS 3D (autoria: CRIADOR HEX E VETOR)
+|           |-- README.md            mapa dos 12 guias
+|           |-- 01..10-*.md          criterios, teardown, Three.js, GLSL, scroll, arte, som, performance, acessibilidade, QA
+|           |-- 11-catalogo-links.md links curados (galerias, estudios, docs, assets)
+|           |-- 12-catalogo-github.md  curadoria + estatisticas dos milhares de repos
+|           |-- catalogo-github/      listas geradas por tema (top 300 geral + 11 categorias + estatisticas)
+|           `-- dados/                repos-github.jsonl / .csv / .json + scripts de coleta e geracao
 |-- biblioteca/
 |     |-- componentes/react-bits/   js-css | ts-css | js-tailwind | ts-tailwind | sounds
 |     |-- skills/                   gsap-skills, motion-design-skill, unslop, img2threejs,
 |     |                             jakubkrehel, elayadesign, garden-skills, mengto
 |     |-- texturas/polyhaven/       texturas PBR CC0 (rock_face, dark_rock_02) + README
-|     `-- referencias-webgl/        6 repos reais de estudo (Three.js/WebGL)
+|     `-- referencias-webgl/        10 repos reais de estudo (6 sites/projetos + webgl-noise, glsl-sandbox, phenomenon, awesome-casestudy)
 |-- exemplos/
 |     |-- menocare-site/            landing Menocare (Silk + DodgeField)
 |     |-- particle-rays-demo/       laboratorio (ParticleRays + NeonGlyphs + GSAP)
 |     |-- hexcorp-security-demo/    demo Hexcorp Security
 |     |-- site-do-zero/             demo estilo site premiado
-|     `-- gsap-plugins-lab/         lab com 18 plugins GSAP rodando (HTML puro, offline)
+|     |-- gsap-plugins-lab/         lab com 18 plugins GSAP rodando (HTML puro, offline)
+|     `-- awwwards-3d-lab/          lab 3D offline: estudio ficticio VETOR (Three.js r187 + GLSL + GSAP + Lenis)
 `-- .gitignore
 ```
+
+> **Assinatura / autoria:** `CRIADOR HEX E VETOR` — acervo Awwwards 3D e lab VETOR°. Preserve e cite ao usar ou estender.
 
 ## Como escolher a variante do React Bits
 

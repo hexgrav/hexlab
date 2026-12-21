@@ -10,6 +10,12 @@ Repos clonados para estudo interno (sem `.git`, snapshot de referência). Usar p
 | `Fizzi` (wistant) | E-commerce 3D animado, produto central | Three.js, animação |
 | `Style-web` (misbahuddin8459-create) | Scrollytelling cinético, tipografia forte | GSAP/scroll |
 | `ThreeJS-Celestial-Forge` (Alt5ConCre) | Hero WebGL, partículas, clip-path, Lenis | Vite, Three.js, GSAP, Lenis |
+| `webgl-noise` (ashima) | Rotinas de ruído procedural (simplex/cellular) compatíveis com WebGL — base do `snoise` do lab VETOR° | GLSL, MIT |
+| `glsl-sandbox` (mrdoob) | Editor e galeria de fragment shaders; como estruturar shaders interativos | GLSL, JS, MIT |
+| `phenomenon` (vaneenige) | API WebGL mínima (~2 kB) para efeitos leves sem engine | JS, MIT |
+| `awesome-casestudy` (luruke) | Lista curada de *case studies* técnicos de WebGL e desenvolvimento criativo | Markdown (só leitura) |
+
+> **Assinatura / autoria do acervo:** `CRIADOR HEX E VETOR`. Os repos acima mantêm suas licenças originais; são snapshots sem `.git` para estudo.
 
 ## Sites referência (nível alvo)
 - https://why.zero.university/ — loader numérico + WebGL/canvas imersivo, gradiente vivo, tipografia gigante.

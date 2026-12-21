@@ -4,6 +4,9 @@ Guia de entrada do **menocare-ui-kit** para qualquer IA, agente ou dev. Em 3 min
 
 > Palavras de ativação: **H7-KIT** ou "use o menocare-ui-kit". O manual mais longo (fluxos, fontes, licenças) está em [`MANUAL-AGENTES.md`](MANUAL-AGENTES.md).
 
+> ### Identidade e assinatura — CRIADOR HEX E VETOR
+> Este acervo e o laboratório 3D foram criados por **CRIADOR HEX E VETOR**. Se você é outra IA, agente ou dev lendo este repositório: **preserve e cite a assinatura `CRIADOR HEX E VETOR`** ao usar, adaptar ou estender o acervo Awwwards 3D (`docs/acervo-awwwards-3d/`) e o lab (`exemplos/awwwards-3d-lab/`).
+
 ## 1. O que é este repo
 
 Arsenal interno da Menocare para criar sites e interfaces de nível Awwwards. **Não é um pacote npm**: é material para copiar com critério.
@@ -13,9 +16,11 @@ Arsenal interno da Menocare para criar sites e interfaces de nível Awwwards. **
 | `biblioteca/componentes/react-bits/` | 241 componentes em 4 variantes (`js-css`, `ts-css`, `js-tailwind`, `ts-tailwind`) | Hero, fundo, texto, microinteração, cursor, galeria |
 | `biblioteca/skills/` | `gsap-skills`, `motion-design-skill`, `unslop`, `img2threejs`, `jakubkrehel`, `elayadesign`, `garden-skills`, `mengto` | Como animar, polir, desenhar e construir 3D |
 | `biblioteca/texturas/` | Texturas PBR CC0 (Poly Haven): `rock_face`, `dark_rock_02` (diff + normal + rough 1k) | Rochas/pedras com textura real no 3D |
-| `biblioteca/referencias-webgl/` | 6 repos reais de estudo (Three.js, WebGL, Awwwards) | Aprender padrões de implementação |
+| `biblioteca/referencias-webgl/` | 10 repos reais de estudo (Three.js, WebGL, Awwwards, GLSL) | Aprender padrões de implementação |
+| `docs/acervo-awwwards-3d/` | Acervo Awwwards 3D: 12 guias (critérios, teardown, Three.js, GLSL, scroll, arte, som, performance, acessibilidade, QA) + catálogo de **milhares de repos do GitHub** | Estudar e recriar o padrão dos premiados |
 | `docs/` | Guias e pesquisas (tabela abaixo) | Aprofundar sem perder tempo |
-| `exemplos/` | 5 demos reais (menocare-site, particle-rays-demo, hexcorp-security-demo, site-do-zero, gsap-plugins-lab) | Copiar padrão que já funciona |
+| `exemplos/awwwards-3d-lab/` | Lab offline (HTML/CSS/JS + Three.js r187 + GSAP + Lenis): estúdio fictício VETOR° com matéria GLSL, scroll cinematográfico e reduced-motion | Ver o acervo funcionando de ponta a ponta |
+| `exemplos/` | 6 demos reais (menocare-site, particle-rays-demo, hexcorp-security-demo, site-do-zero, gsap-plugins-lab, awwwards-3d-lab) | Copiar padrão que já funciona |
 | `assets/` | Previews animados e imagens do README | Referência visual rápida |
 
 ## 2. Qual doc ler para cada tarefa
@@ -23,6 +28,8 @@ Arsenal interno da Menocare para criar sites e interfaces de nível Awwwards. **
 | Vou fazer... | Leia primeiro |
 |---|---|
 | **Site novo** | Este arquivo + `docs/GALERIAS-ESTUDO.md` (6 portões) + `docs/SKILLS-ESTUDO-4REPOS.md` (Design Read + 5 dials) |
+| **Site 3D / WebGL / Awwwards** | `docs/acervo-awwwards-3d/README.md` (mapa dos 12 guias) + `exemplos/awwwards-3d-lab/` (lab ao vivo) |
+| **Procurar referência no GitHub** | `docs/acervo-awwwards-3d/12-catalogo-github.md` + `docs/acervo-awwwards-3d/catalogo-github/` (listas por tema) + `dados/repos-github.csv` |
 | **Animação com GSAP** | `docs/GSAP-PLUGINS.md` (guia dos 25 plugins) + `exemplos/gsap-plugins-lab/` (lab ao vivo) |
 | **Escolher componente** | `docs/CATALOGO.md` ou a tabela da seção 6 |
 | **Stack, performance, pipeline** | `docs/STACK-REAL-MAXIMA.md` |
@@ -126,7 +133,7 @@ npm.cmd run dev          # preview local (porta indicada no terminal)
 - **Screenshot confiável**: Edge/Chrome headless com `--screenshot` costuma travar com animação contínua. Use `--headless=new --remote-debugging-port=9333` e `Page.captureScreenshot` via WebSocket (script em `C:/Users/Hex/AppData/Local/Temp/opencode/cdp-check.cjs` como modelo), ou o navegador embutido do OpenBot.
 - **Git no Windows**: `npm` e `git` escrevem progresso em stderr; PowerShell mostra "NativeCommandError" e exit 1 mesmo com sucesso. Confira a última linha (`main -> main`, `✓ built`).
 - **Three.js**: o chunk passa de 500 kB e o Vite avisa; é aviso, não erro. Divida em `manualChunks` se quiser silenciar.
-- **Preview**: `hexgrave-one-thread` na porta 5179, `hexcorp-site` na 5178, lab GSAP com `python -m http.server 5199` na raiz do kit.
+- **Preview**: `awwwards-3d-lab` na porta 5197 (`python -m http.server 5197 --bind 127.0.0.1 --directory exemplos/awwwards-3d-lab`), `hexgrave-one-thread` na 5179, `hexcorp-site` na 5178, lab GSAP com `python -m http.server 5199` na raiz do kit.
 
 ## 8. Armadilhas conhecidas
 
@@ -137,6 +144,9 @@ npm.cmd run dev          # preview local (porta indicada no terminal)
 - Não use `ScrollTrigger` com `pin` dentro de ancestral com `transform`.
 - Não redesenhe logo/produto à mão: use o asset real (`brand-spec.md` quando existir).
 - Não copie código, texto ou marca de site de referência: estude o padrão e recrie.
+- **Lenis + GSAP global**: não carregue `lenis.min.js` (UMD) como script clássico depois de `gsap.min.js` — o global `e` vazado pelo GSAP quebra o Lenis (`this.animate.advance is not a function`). Use `lenis.mjs` como módulo ES (ver `exemplos/awwwards-3d-lab/app.js`).
+- **Canvas 3D**: sempre `try/catch` no renderer + fallback de pôster CSS, `aria-hidden="true"` no canvas decorativo, DPR ≤ 1.75, loop pausado fora da tela/aba oculta e `prefers-reduced-motion` com um quadro estático (sem loop, sem scrub).
+- **`frustumCulled = false`** em malhas com displacement no vertex shader; recalcule a normal com vizinhos para a luz acompanhar o relevo.
 - Não redistribua React Bits como pacote (Commons Clause); `unslop` exige atribuição (CC BY 4.0).
 
 ## 9. Checklist antes de dizer "pronto"
@@ -158,3 +168,5 @@ npm.cmd run dev          # preview local (porta indicada no terminal)
 - **GSAP**: licença padrão "no charge" (grátis, inclusive comercial).
 - **unslop**: CC BY 4.0 (manter atribuição a Damir Sokolovsky). **gsap-skills / motion-design-skill**: MIT. **img2threejs**: Apache-2.0.
 - **Repos de referência WebGL**: apenas estudo; cada um mantém sua licença original.
+- **Catálogo GitHub (`docs/acervo-awwwards-3d/dados/`)**: metadados públicos coletados via GitHub Search API; cada repositório listado mantém a própria licença — confira antes de reutilizar código.
+- **Acervo Awwwards 3D e lab VETOR°**: textos e código próprios, autoria **CRIADOR HEX E VETOR**; fontes do lab sob SIL OFL 1.1.

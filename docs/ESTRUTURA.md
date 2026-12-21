@@ -22,6 +22,12 @@ menocare-ui-kit/
 |     |-- ESTRUTURA.md         <- este arquivo
 |     |-- CATALOGO.md          <- lista dos 241 componentes
 |     |-- FONTES-E-PREVIEW.md  <- fontes usadas + previews
+|     `-- acervo-awwwards-3d/  <- ACERVO AWWWARDS 3D (autoria: CRIADOR HEX E VETOR)
+|           |-- README.md      mapa dos 12 guias
+|           |-- 01..12-*.md    criterios, teardown, Three.js, GLSL, scroll, arte, som,
+|           |                  performance, acessibilidade, QA, catalogo de links, catalogo GitHub
+|           |-- catalogo-github/  listas geradas (top 300 geral + 11 categorias + estatisticas)
+|           `-- dados/         repos-github.jsonl/.csv/.json + coletar-github.py + gerar-catalogo.py
 |
 |-- biblioteca/                <- o arsenal principal
 |     |
@@ -43,7 +49,9 @@ menocare-ui-kit/
 |
 `-- exemplos/                  <- demos reais para copiar padrao
       |-- menocare-site/           landing Menocare (Silk + DodgeField)
-      `-- particle-rays-demo/      laboratorio (ParticleRays + NeonGlyphs)
+      |-- particle-rays-demo/      laboratorio (ParticleRays + NeonGlyphs)
+      |-- gsap-plugins-lab/        lab com 18 plugins GSAP (HTML puro, offline)
+      `-- awwwards-3d-lab/         lab 3D offline VETOR (Three.js r187 + GLSL + GSAP + Lenis)
 ```
 
 ## Regras da arvore

@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VETOR — Matéria que move marcas | Lab 3D Awwwards</title>
+  <meta name="description" content="Demo técnica do acervo Awwwards 3D do menocare-ui-kit: shader GLSL de matéria viva, scroll cinematográfico com GSAP + Lenis, loader, reduced-motion e fallback sem WebGL." />
+  <meta name="theme-color" content="#07070a" />
+  <link rel="preload" href="./vendor/fonts/InstrumentSerif-italic-400.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="./vendor/fonts/SpaceGrotesk-normal-300_700.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="./style.css" />
+  <script type="importmap">
+    { "imports": { "three": "./vendor/three.module.js" } }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#manifesto">Pular para o conteúdo</a>
+
+  <!-- Loader: contagem curta que revela a cena -->
+  <div class="loader" id="loader" role="status" aria-live="polite" aria-label="Carregando a experiência">
+    <div class="loader__top">
+      <span class="mono">VETOR° — LAB 3D</span>
+      <span class="mono">AWWWARDS STUDY / 01</span>
+    </div>
+    <div class="loader__num" id="loader-num">000</div>
+    <div class="loader__bar"><span id="loader-bar"></span></div>
+  </div>
+
+  <header class="nav" id="nav">
+    <a class="nav__brand" href="#top" aria-label="VETOR, voltar ao topo">
+      <span class="nav__mark" aria-hidden="true"></span> VETOR<sup>°</sup>
+    </a>
+    <nav class="nav__links" aria-label="Seções">
+      <a href="#manifesto">Manifesto</a>
+      <a href="#frentes">Frentes</a>
+      <a href="#processo">Processo</a>
+    </nav>
+    <a class="btn btn--ghost" href="#convite">Explorar o processo</a>
+  </header>
+
+  <main id="top">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero__poster" aria-hidden="true"></div>
+      <canvas class="hero__gl" id="gl" aria-hidden="true"></canvas>
+      <div class="hero__grain" aria-hidden="true"></div>
+
+      <div class="hero__inner">
+        <p class="eyebrow mono"><span class="dot" aria-hidden="true"></span> Demo técnica · WebGL + GLSL + GSAP + Lenis</p>
+        <h1 class="hero__title" id="hero-title">
+          <span class="line"><span>Matéria que</span></span>
+          <span class="line line--italic"><span>move</span></span>
+          <span class="line"><span>marcas.</span></span>
+        </h1>
+
+        <div class="hero__foot">
+          <p class="hero__lead">
+            Um estúdio fictício para provar o padrão: <strong>um</strong> objeto vivo,
+            direção de arte escura e movimento com intenção — sem empilhar efeitos.
+          </p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#frentes">
+              Ver as três frentes
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M4 9h10M10 4.5 14.5 9 10 13.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <span class="hero__micro mono">3 seções · rolagem livre · sem cadastro</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__hud mono" aria-hidden="true">
+        <span id="hud-mode">GLSL · ATIVO</span>
+        <span class="hero__hint">Toque na matéria para perturbá-la</span>
+      </div>
+      <div class="hero__scroll mono" aria-hidden="true"><span>role</span><i></i></div>
+    </section>
+
+    <!-- ================= MANIFESTO ================= -->
+    <section class="manifesto" id="manifesto" aria-labelledby="manifesto-title">
+      <div class="wrap">
+        <p class="kicker mono" data-reveal>01 — Manifesto</p>
+        <h2 class="statement" id="manifesto-title" data-split>
+          Site premiado não é o que tem mais efeito. É o que tem <em>uma ideia</em> que só caberia naquele site.
+        </h2>
+        <div class="manifesto__cols">
+          <p data-reveal>
+            A maioria dos projetos falha por excesso: três fontes display, cinco animações competindo,
+            um shader que ninguém entende. O que a banca reconhece é outra coisa — conceito legível
+            em cinco segundos, tipografia com caráter, ritmo e detalhe.
+          </p>
+          <p data-reveal>
+            Este lab existe para treinar o contrário do carnaval: <strong>um herói</strong> (a matéria viva em GLSL),
+            <strong>um temperamento</strong> (escuro imersivo), <strong>um acento</strong> (laranja fusão) e
+            <strong>uma ação</strong> por seção. O resto é disciplina.
+          </p>
+        </div>
+        <dl class="stats" data-reveal>
+          <div><dt class="mono">Heróis por tela</dt><dd>01</dd></div>
+          <div><dt class="mono">Acento de cor</dt><dd>01</dd></div>
+          <div><dt class="mono">Peso do Three.js</dt><dd>~700<small>kB</small></dd></div>
+          <div><dt class="mono">Plugins GSAP</dt><dd>03</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ================= FRENTES ================= -->
+    <section class="frentes" id="frentes" aria-labelledby="frentes-title">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="kicker mono" data-reveal>02 — Frentes</p>
+          <h2 class="sec-title" id="frentes-title" data-reveal>Três camadas, <em>uma</em> direção.</h2>
+        </header>
+
+        <ol class="cards">
+          <li class="card" data-reveal>
+            <span class="card__num mono">01</span>
+            <h3 class="card__title">Direção 3D</h3>
+            <p class="card__text">Um objeto, uma luz, uma câmera. Geometria icosaédrica subdividida, deslocada por ruído simplex no vertex shader e iluminada por Fresnel no fragment shader.</p>
+            <ul class="tags mono"><li>Three.js</li><li>GLSL</li><li>Fresnel</li></ul>
+            <span class="card__glow" aria-hidden="true"></span>
+          </li>
+          <li class="card" data-reveal>
+            <span class="card__num mono">02</span>
+            <h3 class="card__title">Shaders sob medida</h3>
+            <p class="card__text">A matéria respira com o tempo, reage à velocidade do ponteiro e pulsa quando é tocada. Nada de vídeo de fundo: cada pixel é calculado ao vivo na GPU.</p>
+            <ul class="tags mono"><li>Simplex noise</li><li>FBM</li><li>Uniforms</li></ul>
+            <span class="card__glow" aria-hidden="true"></span>
+          </li>
+          <li class="card" data-reveal>
+            <span class="card__num mono">03</span>
+            <h3 class="card__title">Movimento &amp; scroll</h3>
+            <p class="card__text">Lenis para suavidade, ScrollTrigger para coreografar a câmera e SplitText para revelar o título por linhas mascaradas. Um motor de scroll, nunca dois.</p>
+            <ul class="tags mono"><li>GSAP</li><li>ScrollTrigger</li><li>Lenis</li></ul>
+            <span class="card__glow" aria-hidden="true"></span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= PROCESSO ================= -->
+    <section class="processo" id="processo" aria-labelledby="processo-title">
+      <div class="wrap processo__grid">
+        <div class="processo__sticky">
+          <p class="kicker mono" data-reveal>03 — Processo</p>
+          <h2 class="sec-title" id="processo-title" data-reveal>Do conceito ao <em>polimento</em>.</h2>
+          <p class="processo__note" data-reveal>Quatro etapas que valem mais que qualquer plugin novo. Role para atravessar.</p>
+          <div class="processo__meter" aria-hidden="true"><span id="process-meter"></span></div>
+        </div>
+
+        <ol class="steps">
+          <li class="step" data-reveal>
+            <span class="step__num mono">01 / Conceito</span>
+            <h3>Uma frase, uma imagem</h3>
+            <p>Se o conceito não cabe em uma frase e uma imagem mental, ainda não está pronto. “Matéria que move marcas” define shader, paleta, tipografia e ritmo de uma vez.</p>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__num mono">02 / Protótipo</span>
+            <h3>Feio, mas verdadeiro</h3>
+            <p>Shader básico rodando, câmera e scroll ligados antes de qualquer acabamento. O protótipo responde: a cena aguenta 60 fps? O texto continua legível por cima?</p>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__num mono">03 / Polimento</span>
+            <h3>O detalhe é o design</h3>
+            <p>Curvas de easing, mola do ponteiro, grão sutil, máscaras de linha, estados de foco. É aqui que um site “bonito” vira um site que a banca lembra.</p>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__num mono">04 / Entrega</span>
+            <h3>Funciona para todo mundo</h3>
+            <p>Reduced-motion desliga a coreografia e mostra um quadro estático; sem WebGL entra o pôster em CSS; fora da tela, o loop para. Aí sim vai ao ar.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= CONVITE ================= -->
+    <section class="convite" id="convite" aria-labelledby="convite-title">
+      <div class="wrap">
+        <p class="kicker mono" data-reveal>04 — Convite</p>
+        <h2 class="convite__title" id="convite-title" data-split>Leve o padrão para o seu <em>próximo</em> site.</h2>
+        <div class="convite__row">
+          <a class="btn btn--primary btn--lg" href="#top">
+            Explorar o acervo 3D
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M4 9h10M10 4.5 14.5 9 10 13.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <p class="convite__micro mono">Documentação em docs/acervo-awwwards-3d · offline · sem dependência externa</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot__row">
+      <span class="mono">VETOR° — estúdio fictício de demonstração</span>
+      <span class="mono">Acervo e execução: <strong>CRIADOR HEX E VETOR</strong></span>
+      <a class="mono" href="#top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="./vendor/gsap.min.js"></script>
+  <script src="./vendor/ScrollTrigger.min.js"></script>
+  <script src="./vendor/SplitText.min.js"></script>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

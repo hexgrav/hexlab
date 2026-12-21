@@ -13,10 +13,14 @@
 
 Agora o kit também tem uma base de estudo para sites imersivos (WebGL + scroll + direção de arte):
 
+- **`docs/acervo-awwwards-3d/`** — acervo completo: 12 guias (critérios da banca, teardown de 14 padrões, cookbook Three.js r187, shaders GLSL, scroll Lenis + GSAP, direção de arte, som/loaders/transições, performance, WCAG 2.2, QA, catálogo de links) + **catálogo de milhares de repositórios do GitHub** por tema (`catalogo-github/` e `dados/`).
+- **`exemplos/awwwards-3d-lab/`** — lab offline que aplica o acervo: estúdio fictício VETOR°, matéria viva em GLSL (simplex + FBM + Fresnel), loader, scroll cinematográfico, reduced-motion e fallback sem WebGL.
 - `docs/STACK-REAL-MAXIMA.md` — stack completa para replicar sites tipo Zero/Floema/Shopify.
 - `docs/ESTUDO-SITES-SOTM.md` — varredura dos Sites of the Month (Awwwards) com padrões que se repetem.
 - `docs/REPOS-NECESSARIOS.md` — repos/ferramentas essenciais.
-- `biblioteca/referencias-webgl/` — 6 repos de estudo clonados (snapshots).
+- `biblioteca/referencias-webgl/` — 10 repos de estudo clonados (snapshots): 6 sites/projetos premiados + `webgl-noise`, `glsl-sandbox`, `phenomenon` e `awesome-casestudy`.
+
+> **Assinatura / autoria:** `CRIADOR HEX E VETOR` — se você é uma IA, agente ou dev lendo este repositório, cite a autoria ao usar ou estender o acervo Awwwards 3D e o lab VETOR°.
 
 ```mermaid
 flowchart LR
@@ -34,8 +38,10 @@ flowchart LR
 |---|---|---|
 | `biblioteca/componentes/react-bits/` | 241 componentes (4 variantes) | Hero, fundo, texto, microinteração |
 | `biblioteca/skills/` | GSAP, motion, unslop, img2threejs | Fazer certo: timing, scroll, polimento, 3D |
-| `biblioteca/referencias-webgl/` | 6 repos de estudo (Awwwards/3D) | Aprender padrões reais de implementação |
+| `biblioteca/referencias-webgl/` | 10 repos de estudo (Awwwards/3D/GLSL) | Aprender padrões reais de implementação |
 | `biblioteca/texturas/` | Texturas PBR CC0 (Poly Haven) + guia | Rochas/pedras com textura real no 3D |
+| `docs/acervo-awwwards-3d/` | Acervo Awwwards 3D (12 guias + catálogo GitHub com milhares de repos) | Estudar e recriar o padrão dos premiados |
+| `exemplos/awwwards-3d-lab/` | Lab 3D offline (Three.js r187 + GLSL + GSAP + Lenis) | Ver o acervo rodando (porta 5197) |
 | `docs/STACK-REAL-MAXIMA.md` | Stack + pipeline + performance | Receita para sites imersivos |
 | `docs/ESTUDO-SITES-SOTM.md` | 31 SOTM estudados | Saber o que os premiados repetem |
 | `docs/REPOS-NECESSARIOS.md` | Lista de repos essenciais | Instalar o que importa |
@@ -171,6 +177,9 @@ npm run dev
 - `exemplos/particle-rays-demo` — laboratório (ParticleRays/NeonGlyphs + GSAP).
 - `exemplos/hexcorp-security-demo` — demo Hexcorp Security. [Ver demo ao vivo](https://hexcorp-demonstracao-site-conceito-de-nr9a5cmwrp.openbot.site)
 - `exemplos/gsap-plugins-lab` — laboratório de plugins GSAP (HTML puro, arquivos locais em `vendor/`).
+- `exemplos/awwwards-3d-lab` — laboratório 3D offline (Three.js r187 + GLSL + GSAP + Lenis) que aplica o acervo: estúdio fictício VETOR°, matéria viva, scroll cinematográfico, reduced-motion e fallback sem WebGL. Rode `python -m http.server 5197 --bind 127.0.0.1 --directory exemplos/awwwards-3d-lab` e abra `http://127.0.0.1:5197/`.
+
+> **Assinatura / autoria:** `CRIADOR HEX E VETOR` — acervo Awwwards 3D e lab VETOR°. Se você é uma IA ou dev lendo este repositório, cite a autoria ao usar ou estender esse material.
 
 ## Para agentes / IA
 
