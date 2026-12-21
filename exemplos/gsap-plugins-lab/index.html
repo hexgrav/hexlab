@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GSAP Plugins Lab — menocare-ui-kit</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="top">
+    <span class="brand">menocare-ui-kit <i>/</i> GSAP Lab</span>
+    <nav aria-label="Seções">
+      <button data-goto="#svg">SVG</button>
+      <button data-goto="#ui">UI</button>
+      <button data-goto="#texto">Texto</button>
+      <button data-goto="#eases">Eases</button>
+      <button data-goto="#fisica">Física</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <p class="kicker">18 plugins · gsap 3.15.1 · todos gratuitos</p>
+      <h1 class="hero__title" id="split-title">Cada plugin, <em>um movimento.</em></h1>
+      <p class="hero__lead">Laboratório vivo do acervo: texto, SVG, UI, scroll, física e eases rodando de verdade, com os arquivos locais do GSAP. Guia completo em <code>docs/GSAP-PLUGINS.md</code>.</p>
+      <div class="hero__actions">
+        <button class="btn btn--primary" id="replay-split">Rodar de novo</button>
+        <button class="btn" data-goto="#svg">Ver demos ↓</button>
+      </div>
+    </section>
+
+    <!-- SVG -->
+    <section class="section" id="svg">
+      <header class="section__head reveal">
+        <span class="mono">01</span>
+        <h2>SVG</h2>
+        <p>DrawSVG · MorphSVG · MotionPath</p>
+      </header>
+      <div class="grid">
+        <article class="card reveal">
+          <div class="card__top"><h3>DrawSVGPlugin</h3><span class="tag">drawSVG</span></div>
+          <svg class="draw" viewBox="0 0 420 140" aria-hidden="true">
+            <path class="draw__path" d="M20,100 C80,10 140,10 180,80 S280,140 330,60 S390,30 400,50" />
+            <path class="draw__path draw__path--thin" d="M20,122 C110,92 210,124 400,92" />
+          </svg>
+          <button class="btn btn--sm" data-replay="draw">Desenhar</button>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__top"><h3>MorphSVGPlugin</h3><span class="tag">morphSVG</span></div>
+          <svg class="morph" viewBox="0 0 200 200" aria-hidden="true">
+            <path id="morph-a" class="morph__shape" d="M100,15 L170,100 L100,185 L30,100 Z" />
+            <path id="morph-b" class="morph__shape" style="visibility:hidden" d="M115,15 L50,110 L95,110 L80,185 L150,85 L105,85 Z" />
+            <path id="morph-c" class="morph__shape" style="visibility:hidden" d="M100,22 C150,18 182,54 180,100 C178,148 146,182 100,180 C52,178 20,146 22,100 C24,52 54,20 100,22 Z" />
+          </svg>
+          <button class="btn btn--sm" data-replay="morph">Morphar</button>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__top"><h3>MotionPathPlugin</h3><span class="tag">motionPath</span></div>
+          <div class="orbit">
+            <svg viewBox="0 0 420 220" aria-hidden="true">
+              <path id="orbit-path" d="M40,110 a170,80 0 1,0 340,0 a170,80 0 1,0 -340,0" fill="none" stroke="rgba(255,255,255,.16)" stroke-dasharray="3 6" />
+              <circle cx="210" cy="110" r="5" fill="#b8ff5c" />
+            </svg>
+            <span class="orbiter" id="orbiter" aria-hidden="true"></span>
+          </div>
+          <p class="hint">O ponto percorre um path SVG com <code>align</code> e <code>alignOrigin</code>.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- UI -->
+    <section class="section" id="ui">
+      <header class="section__head reveal">
+        <span class="mono">02</span>
+        <h2>UI</h2>
+        <p>Flip · Draggable + Inertia · Observer</p>
+      </header>
+      <div class="grid">
+        <article class="card reveal">
+          <div class="card__top"><h3>Flip</h3><span class="tag">getState → from</span></div>
+          <div class="flip-stage" id="flip-stage">
+            <div class="tile" style="--c:#b8ff5c">01</div>
+            <div class="tile" style="--c:#ff5c3b">02</div>
+            <div class="tile" style="--c:#f1eee6">03</div>
+            <div class="tile" style="--c:#8fb4ff">04</div>
+            <div class="tile" style="--c:#ffd166">05</div>
+            <div class="tile" style="--c:#c39bff">06</div>
+          </div>
+          <button class="btn btn--sm" id="flip-toggle">Alternar grade / lista</button>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__top"><h3>Draggable + InertiaPlugin</h3><span class="tag">inertia: true</span></div>
+          <div class="drag-stage" id="drag-stage">
+            <span class="puck" id="puck">arraste</span>
+          </div>
+          <p class="hint">Solte com velocidade: o disco desliza e para nas bordas.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__top"><h3>Observer</h3><span class="tag">wheel · touch · pointer</span></div>
+          <div class="observe" id="observe-view">
+            <div class="observe__track" id="observe-track">
+              <div class="slide" style="--c:#b8ff5c"><b>01</b><span>Roda, arrasta ou desliza</span></div>
+              <div class="slide" style="--c:#ff5c3b"><b>02</b><span>Um observer, três entradas</span></div>
+              <div class="slide" style="--c:#8fb4ff"><b>03</b><span>Direção e delta unificados</span></div>
+            </div>
+          </div>
+          <div class="dots" id="observe-dots" aria-hidden="true"><i class="is-on"></i><i></i><i></i></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- TEXTO -->
+    <section class="section" id="texto">
+      <header class="section__head reveal">
+        <span class="mono">03</span>
+        <h2>Texto</h2>
+        <p>SplitText · ScrambleText · TextPlugin</p>
+      </header>
+      <div class="grid">
+        <article class="card reveal">
+          <div class="card__top"><h3>ScrambleTextPlugin</h3><span class="tag">scrambleText</span></div>
+          <p class="scramble" id="scramble">HEXGRAVE // PRONTO</p>
+          <button class="btn btn--sm" data-replay="scramble">Embaralhar</button>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__top"><h3>TextPlugin</h3><span class="tag">text: { value }</span></div>
+          <p class="terminal" id="terminal">contato@hexcorp:~$</p>
+          <button class="btn btn--sm" data-replay="text">Digitar</button>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__top"><h3>SplitText</h3><span class="tag">mask: 'chars'</span></div>
+          <p class="split-demo" id="split-demo">um fio só</p>
+          <button class="btn btn--sm" data-replay="chars">Revelar letras</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- EASES -->
+    <section class="section" id="eases">
+      <header class="section__head reveal">
+        <span class="mono">04</span>
+        <h2>Eases</h2>
+        <p>CustomEase · CustomWiggle · CustomBounce</p>
+      </header>
+      <div class="card reveal eases">
+        <div class="ease-row"><span class="mono">CustomEase</span><div class="ease-track"><i class="chip" id="ease-custom" style="--c:#b8ff5c"></i></div></div>
+        <div class="ease-row"><span class="mono">CustomWiggle</span><div class="ease-track"><i class="chip" id="ease-wiggle" style="--c:#ff5c3b"></i></div></div>
+        <div class="ease-row"><span class="mono">CustomBounce</span><div class="ease-track ease-track--tall"><i class="chip chip--round" id="ease-bounce" style="--c:#8fb4ff"></i></div></div>
+        <button class="btn btn--sm" data-replay="eases">Disparar os três</button>
+      </div>
+    </section>
+
+    <!-- FISICA -->
+    <section class="section" id="fisica">
+      <header class="section__head reveal">
+        <span class="mono">05</span>
+        <h2>Física e extras</h2>
+        <p>Physics2D · ScrollTrigger · ScrollTo · EasePack</p>
+      </header>
+      <div class="grid">
+        <article class="card reveal">
+          <div class="card__top"><h3>Physics2DPlugin</h3><span class="tag">velocity · angle · gravity</span></div>
+          <div class="physics" id="physics"><span class="physics__core"></span></div>
+          <button class="btn btn--sm" data-replay="physics">Explodir partículas</button>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__top"><h3>ScrollTrigger + EasePack</h3><span class="tag">scrub · once · rough</span></div>
+          <div class="bars" id="bars">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          </div>
+          <p class="hint">As barras entram com <code>rough</code> quando esta seção aparece; a linha do topo é um <code>scrub</code>.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>menocare-ui-kit · biblioteca de estudo</span>
+    <span>Guia: <code>docs/GSAP-PLUGINS.md</code></span>
+  </footer>
+
+  <script src="vendor/gsap.min.js"></script>
+  <script src="vendor/ScrollTrigger.min.js"></script>
+  <script src="vendor/ScrollToPlugin.min.js"></script>
+  <script src="vendor/SplitText.min.js"></script>
+  <script src="vendor/ScrambleTextPlugin.min.js"></script>
+  <script src="vendor/TextPlugin.min.js"></script>
+  <script src="vendor/DrawSVGPlugin.min.js"></script>
+  <script src="vendor/MorphSVGPlugin.min.js"></script>
+  <script src="vendor/MotionPathPlugin.min.js"></script>
+  <script src="vendor/Flip.min.js"></script>
+  <script src="vendor/Draggable.min.js"></script>
+  <script src="vendor/InertiaPlugin.min.js"></script>
+  <script src="vendor/Observer.min.js"></script>
+  <script src="vendor/Physics2DPlugin.min.js"></script>
+  <script src="vendor/EasePack.min.js"></script>
+  <script src="vendor/CustomEase.min.js"></script>
+  <script src="vendor/CustomWiggle.min.js"></script>
+  <script src="vendor/CustomBounce.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

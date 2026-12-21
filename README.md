@@ -39,6 +39,8 @@ flowchart LR
 | `docs/STACK-REAL-MAXIMA.md` | Stack + pipeline + performance | Receita para sites imersivos |
 | `docs/ESTUDO-SITES-SOTM.md` | 31 SOTM estudados | Saber o que os premiados repetem |
 | `docs/REPOS-NECESSARIOS.md` | Lista de repos essenciais | Instalar o que importa |
+| `docs/GSAP-PLUGINS.md` | Todos os plugins do GSAP (25) + núcleo + eases + React | Saber qual usar, como e quando |
+| `exemplos/gsap-plugins-lab/` | Lab com 18 plugins rodando (HTML puro) | Ver o motion funcionando sem build |
 | `exemplos/` | Demos reais | Ponto de partida |
 
 ## Receita rápida (30 segundos)
@@ -104,6 +106,20 @@ const mat = new THREE.MeshStandardMaterial({ map: diff, normalMap: nor, roughnes
 
 ![HexGrave — pedras com textura e cruz de luz](assets/preview-hexgrave.png)
 
+## GSAP: todos os plugins estudados
+
+- Guia completo: [`docs/GSAP-PLUGINS.md`](docs/GSAP-PLUGINS.md) — o que cada plugin faz, sintaxe, snippets, armadilhas, receitas para sites Awwwards, performance e acessibilidade.
+- Versão estudada: **gsap 3.15.1**. Desde a 3.13 **todos os plugins são gratuitos** (inclusive SplitText, ScrollSmoother, MorphSVG, DrawSVG, Flip, Inertia).
+- **25 plugins + núcleo**: ScrollTrigger, ScrollSmoother, ScrollToPlugin, SplitText, ScrambleTextPlugin, TextPlugin, DrawSVGPlugin, MorphSVGPlugin, MotionPathPlugin, MotionPathHelper, Flip, Draggable, InertiaPlugin, Observer, Physics2DPlugin, PhysicsPropsPlugin, GSDevTools, EaselPlugin, PixiPlugin, CSSRulePlugin (descontinuado), CustomEase, CustomWiggle, CustomBounce, EasePack, useGSAP (React).
+- **Lab ao vivo:** [`exemplos/gsap-plugins-lab/`](exemplos/gsap-plugins-lab/) — abra o `index.html` (ou `python -m http.server`) e veja SplitText, DrawSVG, MorphSVG, MotionPath, Flip, Draggable + Inertia, Observer, ScrambleText, TextPlugin, CustomEase/Wiggle/Bounce, Physics2D, ScrollTrigger e ScrollTo funcionando com os arquivos locais do GSAP.
+
+```js
+import { gsap } from 'gsap'
+import { ScrollTrigger } from 'gsap/ScrollTrigger'
+import { SplitText } from 'gsap/SplitText'
+gsap.registerPlugin(ScrollTrigger, SplitText) // registre uma vez; importe só o que usa
+```
+
 ## Preview animado por categoria
 
 ### Backgrounds (69)
@@ -153,6 +169,7 @@ npm run dev
 - `exemplos/menocare-site` — landing Menocare (Silk no hero + DodgeField).
 - `exemplos/particle-rays-demo` — laboratório (ParticleRays/NeonGlyphs + GSAP).
 - `exemplos/hexcorp-security-demo` — demo Hexcorp Security. [Ver demo ao vivo](https://hexcorp-demonstracao-site-conceito-de-nr9a5cmwrp.openbot.site)
+- `exemplos/gsap-plugins-lab` — laboratório de plugins GSAP (HTML puro, arquivos locais em `vendor/`).
 
 ## Para agentes / IA
 
