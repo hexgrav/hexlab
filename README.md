@@ -2,117 +2,43 @@
 
 ![Hero animado](assets/hero-animado.svg)
 
-> **O que é isso?** Um arsenal interno para criar sites e interfaces que parecem vivos, sem virar carnaval.
-> Aqui mora o código, o gosto e o manual: componentes prontos, princípios de motion, truques de GSAP, fluxo de 3D por imagem e demos reais.
-> **Regra de ouro:** um efeito impressiona; dez efeitos gritam. Escolha um herói.
+> **O arsenal da Menocare para criar interfaces vivas.**  
+> Componentes prontos, motion com intenção, estudos de sites premiados e uma trilha clara para chegar no nível Awwwards sem virar carnaval.
 
-## Manifesto
-
-```text
-  +----------------------------------------------------------+
-  |  "Nao e sobre animar tudo.                              |
-  |   E sobre fazer a tela parecer que sabe o que faz."     |
-  +----------------------------------------------------------+
-```
-
-- Um botão que respira vale mais que dez banners gritando.
-- O fundo sussurra; o conteúdo fala; o CTA não pisca, ele chama.
-- Cada pixel tem função. Cada animação tem motivo. Cada página tem um batimento.
-- Se parece template genérico de IA, volta pro forno.
-- Se o usuário pediu menos movimento, o movimento respeita (`prefers-reduced-motion`).
+**Regra de ouro:** um efeito impressiona; dez efeitos gritam. Escolha um herói.
 
 ---
 
-## Mapa do kit (1 olhar)
+## O que mudou (modo Awwwards)
+
+Agora o kit também tem uma base de estudo para sites imersivos (WebGL + scroll + direção de arte):
+
+- `docs/STACK-REAL-MAXIMA.md` — stack completa para replicar sites tipo Zero/Floema/Shopify.
+- `docs/ESTUDO-SITES-SOTM.md` — varredura dos Sites of the Month (Awwwards) com padrões que se repetem.
+- `docs/REPOS-NECESSARIOS.md` — repos/ferramentas essenciais.
+- `biblioteca/referencias-webgl/` — 6 repos de estudo clonados (snapshots).
 
 ```mermaid
 flowchart LR
-  A[Brief / Referencia] --> B{Escolha o heroi}
-  B --> C[Background sutil<br/>React Bits]
-  B --> D[Microinteracao<br/>React Bits]
-  B --> E[Texto com presenca<br/>React Bits]
-  C --> F[Motion com intencao<br/>GSAP + Motion Skill]
-  D --> F
-  E --> F
-  F --> G[Polimento<br/>unslop]
-  G --> H{QA}
-  H -->|desktop/mobile/reduced-motion| I[Ship]
-  B -. so se precisar .-> J[3D por imagem<br/>img2threejs]
-  J --> F
+  A[Referência Awwwards] --> B[Direção de arte\n1 conceito + 1 herói]
+  B --> C[Hero 2D forte\nTipografia + CTA]
+  C --> D[Cena 3D/WebGL\nThree.js + shader]
+  D --> E[Scroll scenes\nGSAP + Lenis]
+  E --> F[QA\nmobile + reduced-motion]
+  F --> G[Build + deploy]
 ```
 
-## Arvore de pastas (uma dentro da outra, organizada)
+## Mapa do kit
 
-```text
-menocare-ui-kit/
-|-- assets/                    imagens animadas deste README
-|-- docs/                      catalogo, fontes e estrutura
-|-- biblioteca/
-|     |-- componentes/react-bits/   241 componentes x 4 variantes
-|     `-- skills/                   gsap, motion, unslop, img2threejs
-`-- exemplos/                  menocare-site + particle-rays-demo
-```
-
-Detalhe completo em [docs/ESTRUTURA.md](docs/ESTRUTURA.md).
-
-## O que tem dentro
-
-| Zona | O que é | Escopo | Licença |
-|---|---|---:|---|
-| `biblioteca/componentes/react-bits/` | 241 componentes React em 4 variantes | 241 x 4 pastas | MIT + Commons Clause |
-| `biblioteca/skills/gsap-skills/` | Padrões GSAP/ScrollTrigger/React | skill | MIT |
-| `biblioteca/skills/motion-design-skill/` | Timing, easing, camadas, acessibilidade | skill | MIT |
-| `biblioteca/skills/unslop/` | Tirar cara genérica de UI | skill | CC BY 4.0 (atribuição: Damir Sokolovsky) |
-| `biblioteca/skills/img2threejs/` | Imagem vira Three.js procedural | toolkit | Apache-2.0 |
-| `exemplos/` | Demos reais (Menocare + laboratorio) | 2 projetos | ver fontes dos componentes |
-| `docs/CATALOGO.md` | Lista dos 241 componentes com caminho | 1 arquivo | interno |
-| `MANUAL-AGENTES.md` | Manual rapido para agentes/IA | 1 arquivo | interno |
-
-## Preview animado por categoria
-
-### Backgrounds (69)
-
-![Preview Backgrounds](assets/preview-backgrounds.svg)
-
-Silk, Aurora, DarkVeil, ParticleRays. Fundo de hero sutil, baixo contraste atrás do texto.
-
-### Animations (39)
-
-![Preview Animations](assets/preview-animations.svg)
-
-Magnet, ClickSpark, PixelTrail, StarBorder. Cursor, clique e brilho pontual.
-
-### Components (49)
-
-![Preview Components](assets/preview-components.svg)
-
-TiltedCard, SpotlightCard, Dock. Cards, menus e galerias.
-
-### Micro (51)
-
-![Preview Micro](assets/preview-micro.svg)
-
-DodgeField, Bobble, TiltedPill. Microinteração curta; nunca bloquear o CTA.
-
-### TextAnimations (33)
-
-![Preview TextAnimations](assets/preview-textanimations.svg)
-
-SplitText, BlurText, DecryptedText. Um título-herói por tela.
-
-Lista completa: [docs/CATALOGO.md](docs/CATALOGO.md).
-
-## Fontes do kit (com preview)
-
-![Preview de fontes](assets/preview-fontes.svg)
-
-| Fonte | Onde aparece | Uso |
+| Zona | O que é | Para que serve |
 |---|---|---|
-| DM Sans | demo laboratorio | títulos modernos |
-| Instrument Serif | demo laboratorio | destaque editorial/itálico |
-| Inter | demo Menocare | texto de interface |
-
-Detalhes, pareamentos e como importar: [docs/FONTES-E-PREVIEW.md](docs/FONTES-E-PREVIEW.md).
+| `biblioteca/componentes/react-bits/` | 241 componentes (4 variantes) | Hero, fundo, texto, microinteração |
+| `biblioteca/skills/` | GSAP, motion, unslop, img2threejs | Fazer certo: timing, scroll, polimento, 3D |
+| `biblioteca/referencias-webgl/` | 6 repos de estudo (Awwwards/3D) | Aprender padrões reais de implementação |
+| `docs/STACK-REAL-MAXIMA.md` | Stack + pipeline + performance | Receita para sites imersivos |
+| `docs/ESTUDO-SITES-SOTM.md` | 31 SOTM estudados | Saber o que os premiados repetem |
+| `docs/REPOS-NECESSARIOS.md` | Lista de repos essenciais | Instalar o que importa |
+| `exemplos/` | Demos reais | Ponto de partida |
 
 ## Receita rápida (30 segundos)
 
@@ -122,6 +48,64 @@ Detalhes, pareamentos e como importar: [docs/FONTES-E-PREVIEW.md](docs/FONTES-E-
 4. **Instale as deps** que o componente pedir (`gsap`, `three`, `ogl`, `framer-motion`...).
 5. **Anime com intenção:** timeline GSAP; entrada desacelera, saída acelera.
 6. **QA:** desktop + mobile + `prefers-reduced-motion`. CTA/navegação nunca quebram.
+
+## Receita nível Awwwards (site imersivo)
+
+1. **Conceito:** 1 ideia memorável + paleta curta + tipografia com caráter.
+2. **Loader curto:** contagem/entrada que revela a cena.
+3. **Hero 3D:** 1 cena Three.js (objeto, partículas ou shader) com luz e câmera.
+4. **Scroll-story:** 2-3 cenas amarradas com GSAP/ScrollTrigger (Lenis para suavidade).
+5. **Prova + CTA:** confiança, número real, ação clara.
+6. **Performance:** code-split do 3D, `pixelRatio` máx. 2, pausa fora da tela, assets GLB/Draco.
+7. **Acessibilidade:** `prefers-reduced-motion` desliga parallax/WebGL intenso.
+
+## Stack real (ferramentas)
+
+| Camada | Ferramentas | Por quê |
+|---|---|---|
+| Base | Vite, React, TypeScript | Rápido de construir e manter |
+| 3D/WebGL | Three.js, R3F, drei | Cena, câmera, luz, modelo |
+| Motion | GSAP + ScrollTrigger, Lenis | Cenas no scroll e transições |
+| Assets | Blender, glTF/GLB, Draco/KTX2 | Modelo leve e bonito |
+| Qualidade | Lighthouse, DevTools | Performance real |
+| Deploy | GitHub Pages / Vercel / Cloudflare | Publicar fácil |
+
+## Repos de estudo já no kit
+
+| Repo | O que aprender |
+|---|---|
+| `awwwards-adidas` | Landing 3D produto (Next + Three + GSAP) |
+| `struq-design` | Direção de arte + motion antes de codar |
+| `humble-rose-restaurant` | Storytelling no scroll (GSAP + Lenis + three) |
+| `Fizzi` | E-commerce 3D com objeto central |
+| `Style-web` | Scrollytelling cinético |
+| `ThreeJS-Celestial-Forge` | Hero WebGL + partículas + ScrollTrigger |
+
+## Referências de nível (estudadas)
+
+- [Why Zero](https://why.zero.university/) — loader + WebGL imersivo.
+- [Floema](https://www.floema.com/en) — editorial premium, textura, calma.
+- [Lando Norris](https://landonorris.com/) — marca forte + motion.
+- [Shopify Editions Winter 2026](https://www.shopify.com/editions/winter2026) — narrativa em capítulos.
+- [Ethiack](https://ethiack.com/) — B2B claro (ver/testar/agir) com prova.
+- [Awwwards SOTM](https://www.awwwards.com/websites/sites_of_the_month/) — padrão de excelência.
+
+## Preview animado por categoria
+
+### Backgrounds (69)
+![Preview Backgrounds](assets/preview-backgrounds.svg)
+
+### Animations (39)
+![Preview Animations](assets/preview-animations.svg)
+
+### Components (49)
+![Preview Components](assets/preview-components.svg)
+
+### Micro (51)
+![Preview Micro](assets/preview-micro.svg)
+
+### TextAnimations (33)
+![Preview TextAnimations](assets/preview-textanimations.svg)
 
 ## Como usar um componente (exemplo Silk)
 
@@ -154,7 +138,7 @@ npm run dev
 
 - `exemplos/menocare-site` — landing Menocare (Silk no hero + DodgeField).
 - `exemplos/particle-rays-demo` — laboratório (ParticleRays/NeonGlyphs + GSAP).
-- `exemplos/hexcorp-security-demo` — demonstração Hexcorp Security (DarkVeil, Aurora, SpotlightCard, TiltedCard, Magnet, ClickSpark, DodgeField). [Ver demo ao vivo](https://hexcorp-demonstracao-site-conceito-de-nr9a5cmwrp.openbot.site)
+- `exemplos/hexcorp-security-demo` — demo Hexcorp Security. [Ver demo ao vivo](https://hexcorp-demonstracao-site-conceito-de-nr9a5cmwrp.openbot.site)
 
 ## Para agentes / IA
 
@@ -162,7 +146,7 @@ Leia [MANUAL-AGENTES.md](MANUAL-AGENTES.md) antes de mexer.
 
 ## Licenças e uso
 
-- **React Bits (MIT + Commons Clause):** pode usar/modificar em sites/apps/produtos, inclusive comercial. Não pode vender/redistribuir os componentes em si como pacote/produto. Detalhes em `biblioteca/componentes/react-bits/LICENSE.md`.
+- **React Bits (MIT + Commons Clause):** pode usar/modificar em produtos, não revender os componentes como pacote.
 - **unslop (CC BY 4.0):** manter atribuição a Damir Sokolovsky.
 - **gsap-skills / motion-design-skill:** MIT. **img2threejs:** Apache-2.0.
 - Não commitar segredos (`.env`), `node_modules/` ou `dist/`.
@@ -174,8 +158,7 @@ Leia [MANUAL-AGENTES.md](MANUAL-AGENTES.md) antes de mexer.
 - https://github.com/LottieFiles/motion-design-skill
 - https://github.com/heydamir/unslop
 - https://github.com/img2threejs/img2threejs
-- https://github.com/google-gemini/demolab (referência de skill de front-end)
+- https://www.awwwards.com/
 
 ---
-
 Feito para a equipe Menocare criar interfaces com personalidade, movimento e critério.
